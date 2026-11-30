@@ -1,18 +1,5 @@
 [
  {
-  "id": "inclusionai/ling-3.2-flash:free",
-  "nome": "inclusionAI: Ling 3.2 Flash (free)",
-  "org": "inclusionai",
-  "ctx": 1048576,
-  "modalidade": "text+image->text",
-  "hf_id": "inclusionAI/Ling-3.2-flash",
-  "hf_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-  "licenca": "nao-informada",
-  "dl_hf": 0,
-  "criado": "2026-11-13",
-  "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free"
- },
- {
   "id": "baidu/ernie-5.5-flash-preview:free",
   "nome": "Baidu: ERNIE-5.5-Flash-Preview (free)",
   "org": "baidu",
@@ -20,8 +7,8 @@
   "modalidade": "text->text",
   "hf_id": "baidu/ERNIE-5.5-Flash-Preview",
   "hf_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-  "licenca": "nao-informada",
-  "dl_hf": 0,
+  "licenca": "apache-2.0",
+  "dl_hf": 5959,
   "criado": "2026-11-10",
   "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
  },
@@ -34,7 +21,7 @@
   "hf_id": "LiquidAI/LFM3-1.7B",
   "hf_url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
   "licenca": "other",
-  "dl_hf": 146872,
+  "dl_hf": 135317,
   "criado": "2026-11-06",
   "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
  },
@@ -60,7 +47,7 @@
   "hf_id": "RecursiveSI/flint",
   "hf_url": "https://huggingface.co/RecursiveSI/flint",
   "licenca": "apache-2.0",
-  "dl_hf": 61593,
+  "dl_hf": 50904,
   "criado": "2026-10-21",
   "url": "https://openrouter.ai/recursive/flint-v1.0:free"
  },
@@ -73,22 +60,9 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
   "licenca": "other",
-  "dl_hf": 77219,
+  "dl_hf": 75706,
   "criado": "2026-10-15",
   "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
- },
- {
-  "id": "dots-studio/dots-3-note-preview:free",
-  "nome": "Dots Studio: Dots3-Note Preview (free)",
-  "org": "dots-studio",
-  "ctx": 512000,
-  "modalidade": "text+image->text",
-  "hf_id": "dots-studio/dots3-note-prev",
-  "hf_url": "https://huggingface.co/dots-studio/dots3-note-prev",
-  "licenca": "apache-2.0",
-  "dl_hf": 3696,
-  "criado": "2026-08-14",
-  "url": "https://openrouter.ai/dots-studio/dots-3-note-preview:free"
  },
  {
   "id": "nvidia/nemotron-3.5-lightning:free",
@@ -99,7 +73,7 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
   "licenca": "other",
-  "dl_hf": 701585,
+  "dl_hf": 266777,
   "criado": "2026-08-11",
   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free"
  },
@@ -112,7 +86,7 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
   "licenca": "other",
-  "dl_hf": 849867,
+  "dl_hf": 555849,
   "criado": "2026-06-04",
   "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
  },
@@ -125,7 +99,7 @@
   "hf_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
   "hf_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
   "licenca": "other",
-  "dl_hf": 88155,
+  "dl_hf": 83167,
   "criado": "2026-04-28",
   "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
  },
@@ -138,7 +112,7 @@
   "hf_id": "google/gemma-4-26B-A4B-it",
   "hf_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
   "licenca": "apache-2.0",
-  "dl_hf": 4701565,
+  "dl_hf": 4135807,
   "criado": "2026-04-03",
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free"
  },
@@ -151,7 +125,7 @@
   "hf_id": "google/gemma-4-31B-it",
   "hf_url": "https://huggingface.co/google/gemma-4-31B-it",
   "licenca": "apache-2.0",
-  "dl_hf": 5678445,
+  "dl_hf": 4919819,
   "criado": "2026-04-02",
   "url": "https://openrouter.ai/google/gemma-4-31b-it:free"
  }
