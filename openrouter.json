@@ -1,16 +1,42 @@
 [
  {
-  "id": "baidu/ernie-5.5-flash-preview:free",
-  "nome": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-  "org": "baidu",
-  "ctx": 1024000,
+  "id": "~recursive/flint-latest:free",
+  "nome": "Recursive: Flint Latest (free)",
+  "org": "~recursive",
+  "ctx": 262144,
   "modalidade": "text->text",
-  "hf_id": "baidu/ERNIE-5.5-Flash-Preview",
-  "hf_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+  "hf_id": "",
+  "hf_url": "",
+  "licenca": "nao-informada",
+  "dl_hf": 0,
+  "criado": "2026-12-02",
+  "url": "https://openrouter.ai/~recursive/flint-latest:free"
+ },
+ {
+  "id": "recursive/flint-v1.1:free",
+  "nome": "Recursive: Flint 1.1 (free)",
+  "org": "recursive",
+  "ctx": 262144,
+  "modalidade": "text->text",
+  "hf_id": "RecursiveSI/flint-v1.1",
+  "hf_url": "https://huggingface.co/RecursiveSI/flint-v1.1",
   "licenca": "apache-2.0",
-  "dl_hf": 5959,
-  "criado": "2026-11-10",
-  "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
+  "dl_hf": 3290,
+  "criado": "2026-12-02",
+  "url": "https://openrouter.ai/recursive/flint-v1.1:free"
+ },
+ {
+  "id": "scaledown/toolcall:free",
+  "nome": "ScaleDown: Toolcall (free)",
+  "org": "scaledown",
+  "ctx": 1000000,
+  "modalidade": "text->text",
+  "hf_id": "",
+  "hf_url": "",
+  "licenca": "nao-informada",
+  "dl_hf": 0,
+  "criado": "2026-12-01",
+  "url": "https://openrouter.ai/scaledown/toolcall:free"
  },
  {
   "id": "liquid/lfm-3-1.7b:free",
@@ -21,7 +47,7 @@
   "hf_id": "LiquidAI/LFM3-1.7B",
   "hf_url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
   "licenca": "other",
-  "dl_hf": 135317,
+  "dl_hf": 149974,
   "criado": "2026-11-06",
   "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
  },
@@ -39,19 +65,6 @@
   "url": "https://openrouter.ai/particle-ai/particle-1:free"
  },
  {
-  "id": "recursive/flint-v1.0:free",
-  "nome": "Recursive: Flint (free)",
-  "org": "recursive",
-  "ctx": 262144,
-  "modalidade": "text->text",
-  "hf_id": "RecursiveSI/flint",
-  "hf_url": "https://huggingface.co/RecursiveSI/flint",
-  "licenca": "apache-2.0",
-  "dl_hf": 50904,
-  "criado": "2026-10-21",
-  "url": "https://openrouter.ai/recursive/flint-v1.0:free"
- },
- {
   "id": "nvidia/nemotron-3.5-super-vl:free",
   "nome": "NVIDIA: Nemotron 3.5 Super VL (free)",
   "org": "nvidia",
@@ -60,7 +73,7 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
   "licenca": "other",
-  "dl_hf": 75706,
+  "dl_hf": 90819,
   "criado": "2026-10-15",
   "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
  },
@@ -73,7 +86,7 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
   "licenca": "other",
-  "dl_hf": 266777,
+  "dl_hf": 240487,
   "criado": "2026-08-11",
   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free"
  },
@@ -86,7 +99,7 @@
   "hf_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
   "hf_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
   "licenca": "other",
-  "dl_hf": 555849,
+  "dl_hf": 495221,
   "criado": "2026-06-04",
   "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
  },
@@ -99,7 +112,7 @@
   "hf_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
   "hf_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
   "licenca": "other",
-  "dl_hf": 83167,
+  "dl_hf": 81222,
   "criado": "2026-04-28",
   "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
  },
@@ -112,7 +125,7 @@
   "hf_id": "google/gemma-4-26B-A4B-it",
   "hf_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
   "licenca": "apache-2.0",
-  "dl_hf": 4135807,
+  "dl_hf": 3744678,
   "criado": "2026-04-03",
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free"
  },
@@ -125,7 +138,7 @@
   "hf_id": "google/gemma-4-31B-it",
   "hf_url": "https://huggingface.co/google/gemma-4-31B-it",
   "licenca": "apache-2.0",
-  "dl_hf": 4919819,
+  "dl_hf": 5229720,
   "criado": "2026-04-02",
   "url": "https://openrouter.ai/google/gemma-4-31b-it:free"
  }

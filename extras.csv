@@ -1,218 +1,216 @@
 id,organizacao,categoria,licenca,grupo_licenca,downloads,likes,tarefa,hf_url,github_url
-BAAI/bge-small-en-v1.5,BAAI,Embeddings,mit,Permissiva,42139523,690,feature-extraction,https://huggingface.co/BAAI/bge-small-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
-BAAI/bge-m3,BAAI,Embeddings,mit,Permissiva,37143960,4050,sentence-similarity,https://huggingface.co/BAAI/bge-m3,https://github.com/FlagOpen/FlagEmbedding
-microsoft/Florence-2-base,microsoft,VLMs (imagem → texto),mit,Permissiva,23042320,447,image-text-to-text,https://huggingface.co/microsoft/Florence-2-base,https://github.com/microsoft
-BAAI/bge-large-en-v1.5,BAAI,Embeddings,mit,Permissiva,15513274,788,feature-extraction,https://huggingface.co/BAAI/bge-large-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
-nomic-ai/nomic-embed-text-v1.5,nomic-ai,Embeddings,apache-2.0,Permissiva,10896412,999,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v1.5,https://github.com/nomic-ai
-intfloat/multilingual-e5-small,intfloat,Embeddings,mit,Permissiva,9764285,514,sentence-similarity,https://huggingface.co/intfloat/multilingual-e5-small,https://github.com/intfloat
-BAAI/bge-base-en-v1.5,BAAI,Embeddings,mit,Permissiva,8576600,548,feature-extraction,https://huggingface.co/BAAI/bge-base-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
-intfloat/multilingual-e5-large,intfloat,Embeddings,mit,Permissiva,7706455,1296,feature-extraction,https://huggingface.co/intfloat/multilingual-e5-large,https://github.com/intfloat
-Snowflake/snowflake-arctic-embed-l-v2.0,Snowflake,Embeddings,apache-2.0,Permissiva,6446178,269,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0,https://github.com/Snowflake-Labs
-zai-org/GLM-5.3-Flash,zai-org,VLMs (imagem → texto),mit,Permissiva,5772662,3379,image-text-to-text,https://huggingface.co/zai-org/GLM-5.3-Flash,https://github.com/zai-org
-Qwen/Qwen3.5-9B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,5384283,2473,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-9B,https://github.com/QwenLM
-Alibaba-NLP/gte-multilingual-base,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,5123435,396,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-multilingual-base,https://github.com/Alibaba-NLP
-Qwen/Qwen3.8-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,5121847,22110,image-text-to-text,https://huggingface.co/Qwen/Qwen3.8-27B,https://github.com/QwenLM
-google/gemma-4-31B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,4919819,4482,image-text-to-text,https://huggingface.co/google/gemma-4-31B-it,https://github.com/google-deepmind
-intfloat/multilingual-e5-base,intfloat,Embeddings,mit,Permissiva,4905193,424,sentence-similarity,https://huggingface.co/intfloat/multilingual-e5-base,https://github.com/intfloat
-Qwen/Qwen3.5-2B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4785525,508,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-2B,https://github.com/QwenLM
-google/gemma-4-26B-A4B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,4135807,1874,image-text-to-text,https://huggingface.co/google/gemma-4-26B-A4B-it,https://github.com/google-deepmind
-Qwen/Qwen2.5-VL-7B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4057791,1785,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct,https://github.com/QwenLM
-Qwen/Qwen3-VL-8B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4042215,1284,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct,https://github.com/QwenLM/Qwen3-VL
-microsoft/wavlm-large,microsoft,Embeddings,nao-declarada,Não declarada,3209986,131,feature-extraction,https://huggingface.co/microsoft/wavlm-large,https://github.com/microsoft
-Qwen/Qwen3.5-4B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,3067429,1305,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-4B,https://github.com/QwenLM
-Qwen/Qwen3.6-35B-A3B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,2851393,3206,image-text-to-text,https://huggingface.co/Qwen/Qwen3.6-35B-A3B,https://github.com/QwenLM
-Qwen/Qwen3-Reranker-4B,Qwen,Rerankers,apache-2.0,Permissiva,2597071,199,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-4B,https://github.com/QwenLM/Qwen3-Embedding
-microsoft/TRELLIS-image-large,microsoft,3D,mit,Permissiva,2465539,729,image-to-3d,https://huggingface.co/microsoft/TRELLIS-image-large,https://github.com/microsoft/TRELLIS
-microsoft/TRELLIS.2-4B,microsoft,3D,mit,Permissiva,2451176,1598,image-to-3d,https://huggingface.co/microsoft/TRELLIS.2-4B,https://github.com/microsoft/TRELLIS
-Qwen/Qwen3.6-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,2163463,2370,image-text-to-text,https://huggingface.co/Qwen/Qwen3.6-27B,https://github.com/QwenLM
-BAAI/bge-small-zh-v1.5,BAAI,Embeddings,mit,Permissiva,2050706,178,feature-extraction,https://huggingface.co/BAAI/bge-small-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
-intfloat/e5-small-v2,intfloat,Embeddings,mit,Permissiva,2041231,139,sentence-similarity,https://huggingface.co/intfloat/e5-small-v2,https://github.com/intfloat
-mixedbread-ai/mxbai-embed-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,1909708,855,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1,https://github.com/mixedbread-ai
-intfloat/multilingual-e5-large-instruct,intfloat,Embeddings,mit,Permissiva,1906078,662,feature-extraction,https://huggingface.co/intfloat/multilingual-e5-large-instruct,https://github.com/intfloat
-Qwen/Qwen2.5-VL-3B-Instruct,Qwen,VLMs (imagem → texto),nao-declarada,Não declarada,1901618,762,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct,https://github.com/QwenLM
-Alibaba-NLP/gte-large-en-v1.5,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,1835823,254,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5,https://github.com/Alibaba-NLP
-BAAI/bge-reranker-large,BAAI,Embeddings,mit,Permissiva,1779434,485,feature-extraction,https://huggingface.co/BAAI/bge-reranker-large,https://github.com/FlagOpen/FlagEmbedding
-Qwen/Qwen3.5-0.8B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1661018,870,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-0.8B,https://github.com/QwenLM
-HuggingFaceTB/SmolVLM2-500M-Video-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,1651021,212,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct,https://github.com/huggingface
-Qwen/Qwen3-VL-4B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1486454,549,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct,https://github.com/QwenLM/Qwen3-VL
-Qwen/Qwen3.5-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1370797,1101,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-27B,https://github.com/QwenLM
-Alibaba-NLP/gte-reranker-modernbert-base,Alibaba-NLP,Rerankers,apache-2.0,Permissiva,1323635,113,text-ranking,https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base,https://github.com/Alibaba-NLP
-Qwen/Qwen3-Reranker-0.6B,Qwen,Rerankers,apache-2.0,Permissiva,1298765,443,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-0.6B,https://github.com/QwenLM/Qwen3-Embedding
-nomic-ai/nomic-embed-text-v1,nomic-ai,Embeddings,apache-2.0,Permissiva,1097242,600,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v1,https://github.com/nomic-ai
-google/gemma-3-4b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,1088177,1726,image-text-to-text,https://huggingface.co/google/gemma-3-4b-it,https://github.com/google-deepmind
-Qwen/Qwen3-VL-2B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1083058,529,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct,https://github.com/QwenLM/Qwen3-VL
-OpenGVLab/InternVL2-1B,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,1066390,85,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2-1B,https://github.com/OpenGVLab
-jinaai/jina-embeddings-v3,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,1027084,1177,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v3,https://github.com/jina-ai
-BAAI/bge-base-en,BAAI,Embeddings,mit,Permissiva,979002,73,feature-extraction,https://huggingface.co/BAAI/bge-base-en,https://github.com/FlagOpen/FlagEmbedding
-intfloat/e5-base-v2,intfloat,Embeddings,mit,Permissiva,958001,175,sentence-similarity,https://huggingface.co/intfloat/e5-base-v2,https://github.com/intfloat
-jinaai/jina-embeddings-v2-small-en,jinaai,Embeddings,apache-2.0,Permissiva,951099,159,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-small-en,https://github.com/jina-ai
-allenai/specter2_base,allenai,Embeddings,apache-2.0,Permissiva,931155,57,feature-extraction,https://huggingface.co/allenai/specter2_base,https://github.com/allenai
-facebook/VGGT-1B,facebook,3D,cc-by-nc-4.0,Não comercial,917229,160,image-to-3d,https://huggingface.co/facebook/VGGT-1B,https://github.com/facebookresearch
-Qwen/Qwen2-VL-2B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,895574,534,image-text-to-text,https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct,https://github.com/QwenLM
-google/embeddinggemma-300m,google,Embeddings,gemma,Aberta com restrição,880849,2167,sentence-similarity,https://huggingface.co/google/embeddinggemma-300m,https://github.com/google-deepmind
-facebook/w2v-bert-2.0,facebook,Embeddings,mit,Permissiva,869997,244,feature-extraction,https://huggingface.co/facebook/w2v-bert-2.0,https://github.com/facebookresearch
-Qwen/Qwen3.5-35B-A3B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,804215,1567,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,https://github.com/QwenLM
-intfloat/e5-large-v2,intfloat,Embeddings,mit,Permissiva,797134,294,sentence-similarity,https://huggingface.co/intfloat/e5-large-v2,https://github.com/intfloat
-jinaai/jina-reranker-v3,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,739901,156,text-ranking,https://huggingface.co/jinaai/jina-reranker-v3,https://github.com/jina-ai
-Qwen/Qwen3.8-Flash-Next,Qwen,VLMs (imagem → texto),other,Aberta com restrição,725546,7687,image-text-to-text,https://huggingface.co/Qwen/Qwen3.8-Flash-Next,https://github.com/QwenLM
-Qwen/Qwen3.5-0.8B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,696451,145,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-0.8B-Base,https://github.com/QwenLM
-intfloat/e5-base,intfloat,Embeddings,mit,Permissiva,687291,36,sentence-similarity,https://huggingface.co/intfloat/e5-base,https://github.com/intfloat
-OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF,OpenGVLab,VLMs (imagem → texto),apache-2.0,Permissiva,651572,10,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF,https://github.com/OpenGVLab
-microsoft/wavlm-base-plus,microsoft,Embeddings,nao-declarada,Não declarada,646052,54,feature-extraction,https://huggingface.co/microsoft/wavlm-base-plus,https://github.com/microsoft
-mixedbread-ai/deepset-mxbai-embed-de-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,632733,62,feature-extraction,https://huggingface.co/mixedbread-ai/deepset-mxbai-embed-de-large-v1,https://github.com/mixedbread-ai
-black-forest-labs/FLUX.2-klein-base-4B,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,612914,203,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B,https://github.com/black-forest-labs/flux
-ibm-granite/granite-docling-258M,ibm-granite,VLMs (imagem → texto),apache-2.0,Permissiva,559275,1309,image-text-to-text,https://huggingface.co/ibm-granite/granite-docling-258M,https://github.com/ibm-granite
-nomic-ai/nomic-embed-text-v2-moe,nomic-ai,Embeddings,apache-2.0,Permissiva,547828,518,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe,https://github.com/nomic-ai
-jinaai/jina-embeddings-v5-omni-small,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,542738,183,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-omni-small,https://github.com/jina-ai
-Qwen/Qwen-Image-Edit-2509,Qwen,Edição de imagem,apache-2.0,Permissiva,527736,1273,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit-2509,https://github.com/QwenLM/Qwen-Image
-Alibaba-NLP/gte-base-en-v1.5,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,525477,72,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-base-en-v1.5,https://github.com/Alibaba-NLP
-moonshotai/Kimi-K3,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,521678,12042,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K3,https://github.com/MoonshotAI
-google/embeddinggemma-2,google,Embeddings,apache-2.0,Permissiva,494965,3538,feature-extraction,https://huggingface.co/google/embeddinggemma-2,https://github.com/google-deepmind
-black-forest-labs/FLUX.2-klein-4B,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,476422,1166,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B,https://github.com/black-forest-labs/flux
-google/medgemma-4b-it,google,VLMs (imagem → texto),other,Aberta com restrição,467433,1186,image-text-to-text,https://huggingface.co/google/medgemma-4b-it,https://github.com/google-deepmind
-Snowflake/snowflake-arctic-embed-xs,Snowflake,Embeddings,nao-declarada,Não declarada,444569,45,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-xs,https://github.com/Snowflake-Labs
-Alibaba-NLP/gte-multilingual-reranker-base,Alibaba-NLP,Rerankers,apache-2.0,Permissiva,440473,197,text-ranking,https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base,https://github.com/Alibaba-NLP
-jinaai/jina-reranker-v2-base-multilingual,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,436678,372,text-ranking,https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual,https://github.com/jina-ai
-Qwen/Qwen2-VL-7B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,431799,1299,image-text-to-text,https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct,https://github.com/QwenLM
-Qwen/Qwen3.5-4B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,425689,141,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-4B-Base,https://github.com/QwenLM
-google/gemma-3-12b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,413470,931,image-text-to-text,https://huggingface.co/google/gemma-3-12b-it,https://github.com/google-deepmind
-nvidia/Cosmos-Reason2-2B,nvidia,VLMs (imagem → texto),other,Aberta com restrição,398818,454,image-text-to-text,https://huggingface.co/nvidia/Cosmos-Reason2-2B,https://github.com/NVIDIA
-google/diffusiongemma-26B-A4B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,391995,1354,image-text-to-text,https://huggingface.co/google/diffusiongemma-26B-A4B-it,https://github.com/google-deepmind
-Snowflake/snowflake-arctic-embed-m,Snowflake,Embeddings,apache-2.0,Permissiva,372948,169,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m,https://github.com/Snowflake-Labs
-BAAI/bge-large-zh-v1.5,BAAI,Embeddings,mit,Permissiva,369925,651,feature-extraction,https://huggingface.co/BAAI/bge-large-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
-MiniMaxAI/MiniMax-M3,MiniMaxAI,VLMs (imagem → texto),other,Aberta com restrição,366266,1612,image-text-to-text,https://huggingface.co/MiniMaxAI/MiniMax-M3,
-Snowflake/snowflake-arctic-embed-l,Snowflake,Embeddings,apache-2.0,Permissiva,353103,114,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-l,https://github.com/Snowflake-Labs
-nvidia/llama-nemotron-embed-1b-v2,nvidia,Embeddings,other,Aberta com restrição,350939,72,feature-extraction,https://huggingface.co/nvidia/llama-nemotron-embed-1b-v2,https://github.com/NVIDIA
-jinaai/jina-embeddings-v2-base-en,jinaai,Embeddings,apache-2.0,Permissiva,334696,739,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-en,https://github.com/jina-ai
-stabilityai/TripoSR,stabilityai,3D,mit,Permissiva,323831,700,image-to-3d,https://huggingface.co/stabilityai/TripoSR,https://github.com/VAST-AI-Research/TripoSR
-mixedbread-ai/mxbai-rerank-xsmall-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,308102,59,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-xsmall-v1,https://github.com/mixedbread-ai
-google/gemma-4-31B-it-qat-w4a16-ct,google,VLMs (imagem → texto),apache-2.0,Permissiva,301898,106,image-text-to-text,https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct,https://github.com/google-deepmind
-Qwen/Qwen3-VL-235B-A22B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,292443,431,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct,https://github.com/QwenLM/Qwen3-VL
-Qwen/Qwen3-VL-Reranker-2B,Qwen,Rerankers,apache-2.0,Permissiva,288885,243,text-ranking,https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B,https://github.com/QwenLM/Qwen3-VL
-black-forest-labs/FLUX.2-dev,black-forest-labs,Edição de imagem,other,Aberta com restrição,287524,2636,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-dev,https://github.com/black-forest-labs/flux
-Salesforce/blip2-opt-2.7b,Salesforce,VLMs (imagem → texto),mit,Permissiva,287420,448,image-text-to-text,https://huggingface.co/Salesforce/blip2-opt-2.7b,https://github.com/salesforce
-Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,284464,635,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct,https://github.com/QwenLM/Qwen3-VL
-microsoft/Florence-2-large,microsoft,VLMs (imagem → texto),mit,Permissiva,281325,1899,image-text-to-text,https://huggingface.co/microsoft/Florence-2-large,https://github.com/microsoft
-microsoft/Phi-3.5-vision-instruct,microsoft,VLMs (imagem → texto),mit,Permissiva,276613,749,image-text-to-text,https://huggingface.co/microsoft/Phi-3.5-vision-instruct,https://github.com/microsoft
-Qwen/Qwen3.5-2B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,266613,109,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-2B-Base,https://github.com/QwenLM
-Qwen/Qwen3.5-9B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,264252,171,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-9B-Base,https://github.com/QwenLM
-moonshotai/Kimi-K2.5,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,257467,2903,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K2.5,https://github.com/MoonshotAI
-HuggingFaceTB/SmolVLM-256M-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,255243,431,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct,https://github.com/huggingface
-facebook/hubert-large-ll60k,facebook,Embeddings,apache-2.0,Permissiva,249752,42,feature-extraction,https://huggingface.co/facebook/hubert-large-ll60k,https://github.com/facebookresearch
-jinaai/jina-clip-v1,jinaai,Embeddings,apache-2.0,Permissiva,249456,259,feature-extraction,https://huggingface.co/jinaai/jina-clip-v1,https://github.com/jina-ai
-OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,248159,30,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano,
-Qwen/Qwen-Image-Edit-2511,Qwen,Edição de imagem,apache-2.0,Permissiva,247121,1598,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit-2511,https://github.com/QwenLM/Qwen-Image
-OpenGVLab/InternVL2_5-4B-MPO,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,245214,18,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2_5-4B-MPO,https://github.com/OpenGVLab
-nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,nvidia,VLMs (imagem → texto),other,Aberta com restrição,235920,188,image-text-to-text,https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,https://github.com/NVIDIA
-nvidia/dragon-multiturn-query-encoder,nvidia,Embeddings,other,Aberta com restrição,230950,66,feature-extraction,https://huggingface.co/nvidia/dragon-multiturn-query-encoder,https://github.com/NVIDIA
-nvidia/dragon-multiturn-context-encoder,nvidia,Embeddings,other,Aberta com restrição,230692,31,feature-extraction,https://huggingface.co/nvidia/dragon-multiturn-context-encoder,https://github.com/NVIDIA
-ByteDance-Seed/UI-TARS-1.5-7B,ByteDance-Seed,VLMs (imagem → texto),apache-2.0,Permissiva,228385,627,image-text-to-text,https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B,https://github.com/ByteDance-Seed
-jinaai/jina-embeddings-v3-hf,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,227833,3,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v3-hf,https://github.com/jina-ai
-facebook/bart-base,facebook,Embeddings,apache-2.0,Permissiva,227156,216,feature-extraction,https://huggingface.co/facebook/bart-base,https://github.com/facebookresearch
-google/gemma-3-27b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,224037,2081,image-text-to-text,https://huggingface.co/google/gemma-3-27b-it,https://github.com/google-deepmind
-Qwen/Qwen3-VL-32B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,223742,265,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct,https://github.com/QwenLM/Qwen3-VL
-microsoft/Florence-2-base-ft,microsoft,VLMs (imagem → texto),mit,Permissiva,214976,155,image-text-to-text,https://huggingface.co/microsoft/Florence-2-base-ft,https://github.com/microsoft
-nvidia/NV-Embed-v2,nvidia,Embeddings,cc-by-nc-4.0,Não comercial,206730,525,feature-extraction,https://huggingface.co/nvidia/NV-Embed-v2,https://github.com/NVIDIA
-HuggingFaceTB/SmolVLM2-2.2B-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,195648,344,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct,https://github.com/huggingface
-HuggingFaceTB/SmolVLM-500M-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,188633,202,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct,https://github.com/huggingface
-Qwen/Qwen3.5-122B-A10B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,176521,662,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-122B-A10B,https://github.com/QwenLM
-ibm-granite/granite-speech-4.1-2b-nar,ibm-granite,Embeddings,apache-2.0,Permissiva,170644,61,feature-extraction,https://huggingface.co/ibm-granite/granite-speech-4.1-2b-nar,https://github.com/ibm-granite
-google/paligemma-3b-pt-224,google,VLMs (imagem → texto),gemma,Aberta com restrição,169671,773,image-text-to-text,https://huggingface.co/google/paligemma-3b-pt-224,https://github.com/google-deepmind
-microsoft/harrier-oss-v1-0.6b,microsoft,Embeddings,mit,Permissiva,168719,349,feature-extraction,https://huggingface.co/microsoft/harrier-oss-v1-0.6b,https://github.com/microsoft
-meta-llama/Llama-Guard-4-12B,meta-llama,VLMs (imagem → texto),other,Aberta com restrição,165307,142,image-text-to-text,https://huggingface.co/meta-llama/Llama-Guard-4-12B,https://github.com/meta-llama
-black-forest-labs/FLUX.2-small-decoder,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,159773,193,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-small-decoder,https://github.com/black-forest-labs/flux
-Qwen/Qwen-Image-Edit,Qwen,Edição de imagem,apache-2.0,Permissiva,155907,2598,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit,https://github.com/QwenLM/Qwen-Image
-OpenGVLab/InternVL3_5-8B,OpenGVLab,VLMs (imagem → texto),apache-2.0,Permissiva,155269,109,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL3_5-8B,https://github.com/OpenGVLab
-intfloat/e5-large,intfloat,Embeddings,mit,Permissiva,154943,84,sentence-similarity,https://huggingface.co/intfloat/e5-large,https://github.com/intfloat
-facebook/hubert-base-ls960,facebook,Embeddings,apache-2.0,Permissiva,154463,82,feature-extraction,https://huggingface.co/facebook/hubert-base-ls960,https://github.com/facebookresearch
-BAAI/bge-base-zh-v1.5,BAAI,Embeddings,mit,Permissiva,148037,112,feature-extraction,https://huggingface.co/BAAI/bge-base-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
-MiniMaxAI/MiniMax-M3.1-Flash,MiniMaxAI,VLMs (imagem → texto),other,Aberta com restrição,147332,624,image-text-to-text,https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash,
-black-forest-labs/FLUX.1-Kontext-dev,black-forest-labs,Edição de imagem,other,Aberta com restrição,141206,2998,image-to-image,https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev,https://github.com/black-forest-labs/flux
-moonshotai/Kimi-K2.6,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,137509,1650,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K2.6,https://github.com/MoonshotAI
-Qwen/Qwen3.5-397B-A17B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,136157,1590,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-397B-A17B,https://github.com/QwenLM
-jinaai/jina-embeddings-v2-base-de,jinaai,Embeddings,apache-2.0,Permissiva,133407,85,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-de,https://github.com/jina-ai
-BAAI/bge-small-en,BAAI,Embeddings,mit,Permissiva,131701,95,feature-extraction,https://huggingface.co/BAAI/bge-small-en,https://github.com/FlagOpen/FlagEmbedding
-moonshotai/Kimi-K3.1-Pro,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,130219,2637,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,https://github.com/MoonshotAI
-jinaai/jina-reranker-v3.5,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,128128,58,text-ranking,https://huggingface.co/jinaai/jina-reranker-v3.5,https://github.com/jina-ai
-Qwen/Qwen3-VL-8B-Thinking,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,125744,237,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking,https://github.com/QwenLM/Qwen3-VL
-LiquidAI/LFM2.5-VL-3B,LiquidAI,VLMs (imagem → texto),other,Aberta com restrição,121863,243,image-text-to-text,https://huggingface.co/LiquidAI/LFM2.5-VL-3B,https://github.com/LiquidAI
-Alibaba-NLP/gte-modernbert-base,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,119757,206,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-modernbert-base,https://github.com/Alibaba-NLP
-black-forest-labs/flux-3-image-klein,black-forest-labs,Edição de imagem,other,Aberta com restrição,119034,1187,image-to-image,https://huggingface.co/black-forest-labs/flux-3-image-klein,https://github.com/black-forest-labs/flux
-stabilityai/stable-diffusion-xl-refiner-1.0,stabilityai,Edição de imagem,openrail++,Aberta com restrição,117560,2089,image-to-image,https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0,https://github.com/stabilityai
-facebook/map-anything-apache,facebook,3D,apache-2.0,Permissiva,115460,50,image-to-3d,https://huggingface.co/facebook/map-anything-apache,https://github.com/facebookresearch
-nomic-ai/modernbert-embed-base,nomic-ai,Embeddings,apache-2.0,Permissiva,114491,238,sentence-similarity,https://huggingface.co/nomic-ai/modernbert-embed-base,https://github.com/nomic-ai
-google/medgemma-1.5-4b-it,google,VLMs (imagem → texto),other,Aberta com restrição,110760,1217,image-text-to-text,https://huggingface.co/google/medgemma-1.5-4b-it,https://github.com/google-deepmind
-microsoft/harrier-oss-v1-270m,microsoft,Embeddings,mit,Permissiva,110152,213,feature-extraction,https://huggingface.co/microsoft/harrier-oss-v1-270m,https://github.com/microsoft
-google/gemma-3-4b-pt,google,VLMs (imagem → texto),gemma,Aberta com restrição,109748,180,image-text-to-text,https://huggingface.co/google/gemma-3-4b-pt,https://github.com/google-deepmind
-meta-llama/Llama-4-Scout-17B-16E-Instruct,meta-llama,VLMs (imagem → texto),other,Aberta com restrição,106667,1405,image-text-to-text,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct,https://github.com/meta-llama
-nvidia/NVIDIA-Nemotron-Parse-v1.1,nvidia,VLMs (imagem → texto),other,Aberta com restrição,104580,174,image-text-to-text,https://huggingface.co/nvidia/NVIDIA-Nemotron-Parse-v1.1,https://github.com/NVIDIA
-google/paligemma-3b-ft-cococap-448,google,VLMs (imagem → texto),gemma,Aberta com restrição,104308,4,image-text-to-text,https://huggingface.co/google/paligemma-3b-ft-cococap-448,https://github.com/google-deepmind
-OpenGVLab/InternVL2-2B,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,103110,83,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2-2B,https://github.com/OpenGVLab
-jinaai/jina-embeddings-v5-text-small-retrieval,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,101156,31,sentence-similarity,https://huggingface.co/jinaai/jina-embeddings-v5-text-small-retrieval,https://github.com/jina-ai
-stabilityai/stable-fast-3d,stabilityai,3D,other,Aberta com restrição,94001,1655,image-to-3d,https://huggingface.co/stabilityai/stable-fast-3d,https://github.com/stabilityai
-Snowflake/snowflake-arctic-embed-m-long,Snowflake,Embeddings,apache-2.0,Permissiva,89553,38,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-long,https://github.com/Snowflake-Labs
-Snowflake/snowflake-arctic-embed-m-v1.5,Snowflake,Embeddings,apache-2.0,Permissiva,87088,73,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v1.5,https://github.com/Snowflake-Labs
-allenai/olmOCR-2-7B-1025,allenai,VLMs (imagem → texto),apache-2.0,Permissiva,84352,163,image-text-to-text,https://huggingface.co/allenai/olmOCR-2-7B-1025,https://github.com/allenai
-Alibaba-NLP/gte-Qwen2-1.5B-instruct,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,83292,240,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct,https://github.com/Alibaba-NLP
-black-forest-labs/FLUX.2-klein-9B,black-forest-labs,Edição de imagem,other,Aberta com restrição,81562,1911,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-9B,https://github.com/black-forest-labs/flux
-google/canine-c,google,Embeddings,apache-2.0,Permissiva,78943,48,feature-extraction,https://huggingface.co/google/canine-c,https://github.com/google-deepmind
-jinaai/jina-embeddings-v5-text-nano,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,75169,108,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-text-nano,https://github.com/jina-ai
-Qwen/Qwen2.5-VL-32B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,71923,510,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct,https://github.com/QwenLM
-nvidia/Cosmos-Reason2-32B,nvidia,VLMs (imagem → texto),other,Aberta com restrição,71040,20,image-text-to-text,https://huggingface.co/nvidia/Cosmos-Reason2-32B,https://github.com/NVIDIA
-google/paligemma-3b-mix-224,google,VLMs (imagem → texto),gemma,Aberta com restrição,70267,111,image-text-to-text,https://huggingface.co/google/paligemma-3b-mix-224,https://github.com/google-deepmind
-zai-org/GLM-4.6V-Flash,zai-org,VLMs (imagem → texto),mit,Permissiva,70215,635,image-text-to-text,https://huggingface.co/zai-org/GLM-4.6V-Flash,https://github.com/zai-org
-OpenGVLab/Mini-InternVL-Chat-2B-V1-5,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,68843,74,image-text-to-text,https://huggingface.co/OpenGVLab/Mini-InternVL-Chat-2B-V1-5,https://github.com/OpenGVLab
-jinaai/jina-embeddings-v5-text-small,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,67858,209,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-text-small,https://github.com/jina-ai
-OpenGVLab/InternVL3-1B-hf,OpenGVLab,VLMs (imagem → texto),other,Aberta com restrição,66246,11,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL3-1B-hf,https://github.com/OpenGVLab
-facebook/bart-large,facebook,Embeddings,apache-2.0,Permissiva,66196,208,feature-extraction,https://huggingface.co/facebook/bart-large,https://github.com/facebookresearch
-allenai/Molmo2-4B,allenai,VLMs (imagem → texto),apache-2.0,Permissiva,60835,56,image-text-to-text,https://huggingface.co/allenai/Molmo2-4B,https://github.com/allenai
-OpenMOSS-Team/MOSS-Audio-Tokenizer,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,60682,47,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer,
-BAAI/bge-multilingual-gemma2,BAAI,Embeddings,gemma,Aberta com restrição,60527,204,feature-extraction,https://huggingface.co/BAAI/bge-multilingual-gemma2,https://github.com/FlagOpen/FlagEmbedding
-Qwen/Qwen3-Reranker-8B,Qwen,Rerankers,apache-2.0,Permissiva,59663,299,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-8B,https://github.com/QwenLM/Qwen3-Embedding
-jinaai/jina-clip-v2,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,58679,346,feature-extraction,https://huggingface.co/jinaai/jina-clip-v2,https://github.com/jina-ai
-mixedbread-ai/mxbai-rerank-large-v2,mixedbread-ai,Rerankers,apache-2.0,Permissiva,57395,146,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v2,https://github.com/mixedbread-ai
-allenai/Molmo2-8B,allenai,VLMs (imagem → texto),apache-2.0,Permissiva,57278,202,image-text-to-text,https://huggingface.co/allenai/Molmo2-8B,https://github.com/allenai
-Salesforce/GTA1-7B-2507,Salesforce,VLMs (imagem → texto),apache-2.0,Permissiva,55977,3,image-text-to-text,https://huggingface.co/Salesforce/GTA1-7B-2507,https://github.com/salesforce
-black-forest-labs/FLUX.2-klein-base-9B,black-forest-labs,Edição de imagem,other,Aberta com restrição,53450,473,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B,https://github.com/black-forest-labs/flux
-facebook/encodec_24khz,facebook,Embeddings,nao-declarada,Não declarada,47600,59,feature-extraction,https://huggingface.co/facebook/encodec_24khz,https://github.com/facebookresearch
-black-forest-labs/flux-3-image-klein-base,black-forest-labs,Edição de imagem,other,Aberta com restrição,47159,277,image-to-image,https://huggingface.co/black-forest-labs/flux-3-image-klein-base,https://github.com/black-forest-labs/flux
-jinaai/jina-reranker-v1-turbo-en,jinaai,Rerankers,apache-2.0,Permissiva,47025,67,text-ranking,https://huggingface.co/jinaai/jina-reranker-v1-turbo-en,https://github.com/jina-ai
-BAAI/bge-large-en,BAAI,Embeddings,mit,Permissiva,46828,231,feature-extraction,https://huggingface.co/BAAI/bge-large-en,https://github.com/FlagOpen/FlagEmbedding
-Snowflake/snowflake-arctic-embed-s,Snowflake,Embeddings,apache-2.0,Permissiva,45963,29,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-s,https://github.com/Snowflake-Labs
-Snowflake/snowflake-arctic-embed-m-v2.0,Snowflake,Embeddings,apache-2.0,Permissiva,45260,112,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0,https://github.com/Snowflake-Labs
-mixedbread-ai/mxbai-embed-xsmall-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,40836,39,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-xsmall-v1,https://github.com/mixedbread-ai
-intfloat/e5-small,intfloat,Embeddings,mit,Permissiva,39755,47,sentence-similarity,https://huggingface.co/intfloat/e5-small,https://github.com/intfloat
-LiquidAI/LFM2.5-ColBERT-350M,LiquidAI,Embeddings,other,Aberta com restrição,35753,124,sentence-similarity,https://huggingface.co/LiquidAI/LFM2.5-ColBERT-350M,https://github.com/LiquidAI
-mixedbread-ai/mxbai-rerank-base-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,33445,48,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-base-v1,https://github.com/mixedbread-ai
-facebook/encodec_32khz,facebook,Embeddings,nao-declarada,Não declarada,31946,22,feature-extraction,https://huggingface.co/facebook/encodec_32khz,https://github.com/facebookresearch
-google/muril-large-cased,google,Embeddings,nao-declarada,Não declarada,31279,26,feature-extraction,https://huggingface.co/google/muril-large-cased,https://github.com/google-deepmind
-OpenMOSS-Team/MOSS-Audio-Tokenizer-v2,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,29526,25,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2,
-facebook/map-anything,facebook,3D,cc-by-nc-4.0,Não comercial,28623,111,image-to-3d,https://huggingface.co/facebook/map-anything,https://github.com/facebookresearch
-jinaai/jina-embeddings-v5-text-nano-retrieval,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,28393,19,sentence-similarity,https://huggingface.co/jinaai/jina-embeddings-v5-text-nano-retrieval,https://github.com/jina-ai
-Qwen/Qwen3-VL-Reranker-8B,Qwen,Rerankers,apache-2.0,Permissiva,27177,184,text-ranking,https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B,https://github.com/QwenLM/Qwen3-VL
-mixedbread-ai/mxbai-embed-2d-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,26226,44,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-2d-large-v1,https://github.com/mixedbread-ai
-intfloat/e5-mistral-7b-instruct,intfloat,Embeddings,mit,Permissiva,25101,570,feature-extraction,https://huggingface.co/intfloat/e5-mistral-7b-instruct,https://github.com/intfloat
-microsoft/wavlm-base,microsoft,Embeddings,nao-declarada,Não declarada,24500,18,feature-extraction,https://huggingface.co/microsoft/wavlm-base,https://github.com/microsoft
-mixedbread-ai/mxbai-rerank-large-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,23838,144,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v1,https://github.com/mixedbread-ai
-nvidia/llama-nemotron-rerank-1b-v2,nvidia,Rerankers,other,Aberta com restrição,21813,72,text-ranking,https://huggingface.co/nvidia/llama-nemotron-rerank-1b-v2,https://github.com/NVIDIA
-mixedbread-ai/mxbai-rerank-base-v2,mixedbread-ai,Rerankers,apache-2.0,Permissiva,21070,66,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-base-v2,https://github.com/mixedbread-ai
-BAAI/llm-embedder,BAAI,Embeddings,mit,Permissiva,18039,128,feature-extraction,https://huggingface.co/BAAI/llm-embedder,https://github.com/FlagOpen
-facebook/dpr-question_encoder-single-nq-base,facebook,Embeddings,cc-by-nc-4.0,Não comercial,17783,40,feature-extraction,https://huggingface.co/facebook/dpr-question_encoder-single-nq-base,https://github.com/facebookresearch
-nvidia/Fixer,nvidia,Edição de imagem,other,Aberta com restrição,15209,36,image-to-image,https://huggingface.co/nvidia/Fixer,https://github.com/NVIDIA
-jinaai/jina-reranker-v1-tiny-en,jinaai,Rerankers,apache-2.0,Permissiva,15090,30,text-ranking,https://huggingface.co/jinaai/jina-reranker-v1-tiny-en,https://github.com/jina-ai
-BAAI/bge-small-zh,BAAI,Embeddings,mit,Permissiva,14536,30,feature-extraction,https://huggingface.co/BAAI/bge-small-zh,https://github.com/FlagOpen/FlagEmbedding
-jinaai/jina-embeddings-v2-base-zh,jinaai,Embeddings,apache-2.0,Permissiva,14418,247,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-zh,https://github.com/jina-ai
-facebook/contriever-msmarco,facebook,Embeddings,nao-declarada,Não declarada,13784,38,feature-extraction,https://huggingface.co/facebook/contriever-msmarco,https://github.com/facebookresearch
-nvidia/C-RADIOv4-SO400M,nvidia,Embeddings,other,Aberta com restrição,13675,52,feature-extraction,https://huggingface.co/nvidia/C-RADIOv4-SO400M,https://github.com/NVIDIA
-microsoft/TRELLIS-text-xlarge,microsoft,3D,mit,Permissiva,10897,92,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-xlarge,https://github.com/microsoft/TRELLIS
-nvidia/llama-nemotron-embed-vl-1b-v2,nvidia,Embeddings,other,Aberta com restrição,10835,111,sentence-similarity,https://huggingface.co/nvidia/llama-nemotron-embed-vl-1b-v2,https://github.com/NVIDIA
-nvidia/llama-embed-nemotron-8b,nvidia,Embeddings,other,Aberta com restrição,10831,173,feature-extraction,https://huggingface.co/nvidia/llama-embed-nemotron-8b,https://github.com/NVIDIA
-jinaai/jina-embeddings-v2-base-es,jinaai,Embeddings,apache-2.0,Permissiva,10267,36,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-es,https://github.com/jina-ai
-microsoft/TRELLIS-text-large,microsoft,3D,mit,Permissiva,6876,22,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-large,https://github.com/microsoft/TRELLIS
-openai/shap-e,openai,3D,mit,Permissiva,5161,302,text-to-3d,https://huggingface.co/openai/shap-e,https://github.com/openai/shap-e
-stabilityai/stable-point-aware-3d,stabilityai,3D,other,Aberta com restrição,4065,477,image-to-3d,https://huggingface.co/stabilityai/stable-point-aware-3d,https://github.com/stabilityai
-nvidia/Lyra-2.0,nvidia,3D,nao-declarada,Não declarada,3965,392,image-to-3d,https://huggingface.co/nvidia/Lyra-2.0,https://github.com/NVIDIA
-facebook/VGGT-1B-Commercial,facebook,3D,other,Aberta com restrição,3679,176,image-to-3d,https://huggingface.co/facebook/VGGT-1B-Commercial,https://github.com/facebookresearch
-nvidia/llama-nemotron-rerank-vl-1b-v2,nvidia,Rerankers,other,Aberta com restrição,2653,75,text-ranking,https://huggingface.co/nvidia/llama-nemotron-rerank-vl-1b-v2,https://github.com/NVIDIA
-microsoft/TRELLIS-text-base,microsoft,3D,mit,Permissiva,2083,27,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-base,https://github.com/microsoft/TRELLIS
-facebook/map-anything-v1,facebook,3D,cc-by-nc-4.0,Não comercial,1377,30,image-to-3d,https://huggingface.co/facebook/map-anything-v1,https://github.com/facebookresearch
+BAAI/bge-small-en-v1.5,BAAI,Embeddings,mit,Permissiva,40534170,577,feature-extraction,https://huggingface.co/BAAI/bge-small-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
+BAAI/bge-m3,BAAI,Embeddings,mit,Permissiva,37756557,3671,sentence-similarity,https://huggingface.co/BAAI/bge-m3,https://github.com/FlagOpen/FlagEmbedding
+microsoft/Florence-2-base,microsoft,VLMs (imagem → texto),mit,Permissiva,19001963,420,image-text-to-text,https://huggingface.co/microsoft/Florence-2-base,https://github.com/microsoft
+BAAI/bge-large-en-v1.5,BAAI,Embeddings,mit,Permissiva,15406570,698,feature-extraction,https://huggingface.co/BAAI/bge-large-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
+intfloat/multilingual-e5-small,intfloat,Embeddings,mit,Permissiva,10460179,437,sentence-similarity,https://huggingface.co/intfloat/multilingual-e5-small,https://github.com/intfloat
+nomic-ai/nomic-embed-text-v1.5,nomic-ai,Embeddings,apache-2.0,Permissiva,9593214,914,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v1.5,https://github.com/nomic-ai
+Alibaba-NLP/gte-multilingual-base,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,9099625,386,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-multilingual-base,https://github.com/Alibaba-NLP
+BAAI/bge-base-en-v1.5,BAAI,Embeddings,mit,Permissiva,8674331,464,feature-extraction,https://huggingface.co/BAAI/bge-base-en-v1.5,https://github.com/FlagOpen/FlagEmbedding
+intfloat/multilingual-e5-large,intfloat,Embeddings,mit,Permissiva,7915474,1266,feature-extraction,https://huggingface.co/intfloat/multilingual-e5-large,https://github.com/intfloat
+Snowflake/snowflake-arctic-embed-l-v2.0,Snowflake,Embeddings,apache-2.0,Permissiva,7670316,257,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0,https://github.com/Snowflake-Labs
+zai-org/GLM-5.3-Flash,zai-org,VLMs (imagem → texto),mit,Permissiva,5482947,3244,image-text-to-text,https://huggingface.co/zai-org/GLM-5.3-Flash,https://github.com/zai-org
+google/gemma-4-31B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,5229720,4449,image-text-to-text,https://huggingface.co/google/gemma-4-31B-it,https://github.com/google-deepmind
+Qwen/Qwen3.5-9B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4970764,2428,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-9B,https://github.com/QwenLM
+intfloat/multilingual-e5-base,intfloat,Embeddings,mit,Permissiva,4945045,402,sentence-similarity,https://huggingface.co/intfloat/multilingual-e5-base,https://github.com/intfloat
+Qwen/Qwen3.5-2B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4567562,507,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-2B,https://github.com/QwenLM
+Qwen/Qwen3.8-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,4291920,21126,image-text-to-text,https://huggingface.co/Qwen/Qwen3.8-27B,https://github.com/QwenLM
+google/gemma-4-26B-A4B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,3744678,1826,image-text-to-text,https://huggingface.co/google/gemma-4-26B-A4B-it,https://github.com/google-deepmind
+Qwen/Qwen3-VL-8B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,3539775,1233,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct,https://github.com/QwenLM/Qwen3-VL
+Qwen/Qwen2.5-VL-7B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,3254607,1741,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct,https://github.com/QwenLM
+Qwen/Qwen3.6-35B-A3B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,3016437,3230,image-text-to-text,https://huggingface.co/Qwen/Qwen3.6-35B-A3B,https://github.com/QwenLM
+Qwen/Qwen3.5-4B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,2986889,1298,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-4B,https://github.com/QwenLM
+microsoft/wavlm-large,microsoft,Embeddings,nao-declarada,Não declarada,2864011,123,feature-extraction,https://huggingface.co/microsoft/wavlm-large,https://github.com/microsoft
+microsoft/TRELLIS.2-4B,microsoft,3D,mit,Permissiva,2512652,1589,image-to-3d,https://huggingface.co/microsoft/TRELLIS.2-4B,https://github.com/microsoft/TRELLIS
+Alibaba-NLP/gte-large-en-v1.5,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,2438834,239,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5,https://github.com/Alibaba-NLP
+microsoft/TRELLIS-image-large,microsoft,3D,mit,Permissiva,2390172,714,image-to-3d,https://huggingface.co/microsoft/TRELLIS-image-large,https://github.com/microsoft/TRELLIS
+Qwen/Qwen3-Reranker-4B,Qwen,Rerankers,apache-2.0,Permissiva,2316207,184,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-4B,https://github.com/QwenLM/Qwen3-Embedding
+intfloat/e5-small-v2,intfloat,Embeddings,mit,Permissiva,2301926,127,sentence-similarity,https://huggingface.co/intfloat/e5-small-v2,https://github.com/intfloat
+intfloat/multilingual-e5-large-instruct,intfloat,Embeddings,mit,Permissiva,1960450,647,feature-extraction,https://huggingface.co/intfloat/multilingual-e5-large-instruct,https://github.com/intfloat
+Qwen/Qwen2.5-VL-3B-Instruct,Qwen,VLMs (imagem → texto),nao-declarada,Não declarada,1862723,745,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct,https://github.com/QwenLM
+Qwen/Qwen3.6-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1855663,2344,image-text-to-text,https://huggingface.co/Qwen/Qwen3.6-27B,https://github.com/QwenLM
+mixedbread-ai/mxbai-embed-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,1822212,834,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1,https://github.com/mixedbread-ai
+Qwen/Qwen3.5-0.8B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1786333,869,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-0.8B,https://github.com/QwenLM
+BAAI/bge-reranker-large,BAAI,Embeddings,mit,Permissiva,1712640,472,feature-extraction,https://huggingface.co/BAAI/bge-reranker-large,https://github.com/FlagOpen/FlagEmbedding
+BAAI/bge-small-zh-v1.5,BAAI,Embeddings,mit,Permissiva,1688015,161,feature-extraction,https://huggingface.co/BAAI/bge-small-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
+HuggingFaceTB/SmolVLM2-500M-Video-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,1461534,202,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct,https://github.com/huggingface
+Qwen/Qwen3.5-27B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1399832,1090,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-27B,https://github.com/QwenLM
+Qwen/Qwen3-VL-4B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1368897,538,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct,https://github.com/QwenLM/Qwen3-VL
+Alibaba-NLP/gte-reranker-modernbert-base,Alibaba-NLP,Rerankers,apache-2.0,Permissiva,1338200,103,text-ranking,https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base,https://github.com/Alibaba-NLP
+Qwen/Qwen3-Reranker-0.6B,Qwen,Rerankers,apache-2.0,Permissiva,1273885,437,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-0.6B,https://github.com/QwenLM/Qwen3-Embedding
+nomic-ai/nomic-embed-text-v1,nomic-ai,Embeddings,apache-2.0,Permissiva,1223806,589,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v1,https://github.com/nomic-ai
+stabilityai/stable-fast-3d,stabilityai,3D,other,Aberta com restrição,1164607,1717,image-to-3d,https://huggingface.co/stabilityai/stable-fast-3d,https://github.com/stabilityai
+OpenGVLab/InternVL2-1B,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,1115434,84,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2-1B,https://github.com/OpenGVLab
+Qwen/Qwen3-VL-2B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,1014366,509,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct,https://github.com/QwenLM/Qwen3-VL
+jinaai/jina-embeddings-v3,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,993671,1168,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v3,https://github.com/jina-ai
+allenai/specter2_base,allenai,Embeddings,apache-2.0,Permissiva,989989,47,feature-extraction,https://huggingface.co/allenai/specter2_base,https://github.com/allenai
+google/gemma-3-4b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,975409,1738,image-text-to-text,https://huggingface.co/google/gemma-3-4b-it,https://github.com/google-deepmind
+google/embeddinggemma-300m,google,Embeddings,gemma,Aberta com restrição,956287,2117,sentence-similarity,https://huggingface.co/google/embeddinggemma-300m,https://github.com/google-deepmind
+jinaai/jina-embeddings-v2-small-en,jinaai,Embeddings,apache-2.0,Permissiva,939150,144,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-small-en,https://github.com/jina-ai
+intfloat/e5-base-v2,intfloat,Embeddings,mit,Permissiva,934547,159,sentence-similarity,https://huggingface.co/intfloat/e5-base-v2,https://github.com/intfloat
+facebook/VGGT-1B,facebook,3D,cc-by-nc-4.0,Não comercial,915870,155,image-to-3d,https://huggingface.co/facebook/VGGT-1B,https://github.com/facebookresearch
+Qwen/Qwen2-VL-2B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,895619,528,image-text-to-text,https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct,https://github.com/QwenLM
+Alibaba-NLP/gte-multilingual-reranker-base,Alibaba-NLP,Rerankers,apache-2.0,Permissiva,837442,197,text-ranking,https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base,https://github.com/Alibaba-NLP
+Qwen/Qwen3.5-35B-A3B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,811954,1561,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,https://github.com/QwenLM
+intfloat/e5-large-v2,intfloat,Embeddings,mit,Permissiva,781746,284,sentence-similarity,https://huggingface.co/intfloat/e5-large-v2,https://github.com/intfloat
+jinaai/jina-reranker-v3,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,741945,146,text-ranking,https://huggingface.co/jinaai/jina-reranker-v3,https://github.com/jina-ai
+ibm-granite/granite-docling-258M,ibm-granite,VLMs (imagem → texto),apache-2.0,Permissiva,701897,1304,image-text-to-text,https://huggingface.co/ibm-granite/granite-docling-258M,https://github.com/ibm-granite
+microsoft/wavlm-base-plus,microsoft,Embeddings,nao-declarada,Não declarada,697242,46,feature-extraction,https://huggingface.co/microsoft/wavlm-base-plus,https://github.com/microsoft
+facebook/w2v-bert-2.0,facebook,Embeddings,mit,Permissiva,655988,237,feature-extraction,https://huggingface.co/facebook/w2v-bert-2.0,https://github.com/facebookresearch
+OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF,OpenGVLab,VLMs (imagem → texto),apache-2.0,Permissiva,650736,10,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF,https://github.com/OpenGVLab
+Qwen/Qwen3.8-Flash-Next,Qwen,VLMs (imagem → texto),other,Aberta com restrição,634048,7131,image-text-to-text,https://huggingface.co/Qwen/Qwen3.8-Flash-Next,https://github.com/QwenLM
+Alibaba-NLP/gte-base-en-v1.5,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,633314,71,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-base-en-v1.5,https://github.com/Alibaba-NLP
+black-forest-labs/FLUX.2-klein-base-4B,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,612394,205,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B,https://github.com/black-forest-labs/flux
+mixedbread-ai/deepset-mxbai-embed-de-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,594322,62,feature-extraction,https://huggingface.co/mixedbread-ai/deepset-mxbai-embed-de-large-v1,https://github.com/mixedbread-ai
+Qwen/Qwen3.5-0.8B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,593523,137,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-0.8B-Base,https://github.com/QwenLM
+jinaai/jina-reranker-v2-base-multilingual,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,538756,359,text-ranking,https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual,https://github.com/jina-ai
+intfloat/e5-base,intfloat,Embeddings,mit,Permissiva,535815,27,sentence-similarity,https://huggingface.co/intfloat/e5-base,https://github.com/intfloat
+nomic-ai/nomic-embed-text-v2-moe,nomic-ai,Embeddings,apache-2.0,Permissiva,473450,504,sentence-similarity,https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe,https://github.com/nomic-ai
+moonshotai/Kimi-K3,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,472654,11912,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K3,https://github.com/MoonshotAI
+black-forest-labs/FLUX.2-klein-4B,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,468248,1174,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B,https://github.com/black-forest-labs/flux
+Qwen/Qwen3-VL-Reranker-2B,Qwen,Rerankers,apache-2.0,Permissiva,462823,231,text-ranking,https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B,https://github.com/QwenLM/Qwen3-VL
+Qwen/Qwen-Image-Edit-2509,Qwen,Edição de imagem,apache-2.0,Permissiva,434388,1268,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit-2509,https://github.com/QwenLM/Qwen-Image
+stabilityai/TripoSR,stabilityai,3D,mit,Permissiva,421047,704,image-to-3d,https://huggingface.co/stabilityai/TripoSR,https://github.com/VAST-AI-Research/TripoSR
+nvidia/Cosmos-Reason2-2B,nvidia,VLMs (imagem → texto),other,Aberta com restrição,404239,474,image-text-to-text,https://huggingface.co/nvidia/Cosmos-Reason2-2B,https://github.com/NVIDIA
+google/medgemma-4b-it,google,VLMs (imagem → texto),other,Aberta com restrição,400150,1197,image-text-to-text,https://huggingface.co/google/medgemma-4b-it,https://github.com/google-deepmind
+BAAI/bge-large-zh-v1.5,BAAI,Embeddings,mit,Permissiva,390518,651,feature-extraction,https://huggingface.co/BAAI/bge-large-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
+google/embeddinggemma-2,google,Embeddings,apache-2.0,Permissiva,377981,3300,feature-extraction,https://huggingface.co/google/embeddinggemma-2,https://github.com/google-deepmind
+google/gemma-3-12b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,377852,941,image-text-to-text,https://huggingface.co/google/gemma-3-12b-it,https://github.com/google-deepmind
+MiniMaxAI/MiniMax-M3,MiniMaxAI,VLMs (imagem → texto),other,Aberta com restrição,376483,1326,image-text-to-text,https://huggingface.co/MiniMaxAI/MiniMax-M3,
+Snowflake/snowflake-arctic-embed-m,Snowflake,Embeddings,apache-2.0,Permissiva,374000,169,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m,https://github.com/Snowflake-Labs
+Snowflake/snowflake-arctic-embed-xs,Snowflake,Embeddings,nao-declarada,Não declarada,362026,44,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-xs,https://github.com/Snowflake-Labs
+nvidia/llama-nemotron-embed-1b-v2,nvidia,Embeddings,other,Aberta com restrição,354444,67,feature-extraction,https://huggingface.co/nvidia/llama-nemotron-embed-1b-v2,https://github.com/NVIDIA
+Qwen/Qwen2-VL-7B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,352880,1291,image-text-to-text,https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct,https://github.com/QwenLM
+BAAI/bge-base-en,BAAI,Embeddings,mit,Permissiva,338764,62,feature-extraction,https://huggingface.co/BAAI/bge-base-en,https://github.com/FlagOpen/FlagEmbedding
+jinaai/jina-embeddings-v2-base-en,jinaai,Embeddings,apache-2.0,Permissiva,325578,739,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-en,https://github.com/jina-ai
+jinaai/jina-embeddings-v5-omni-small,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,317221,172,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-omni-small,https://github.com/jina-ai
+google/gemma-4-31B-it-qat-w4a16-ct,google,VLMs (imagem → texto),apache-2.0,Permissiva,300536,94,image-text-to-text,https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct,https://github.com/google-deepmind
+black-forest-labs/FLUX.2-dev,black-forest-labs,Edição de imagem,other,Aberta com restrição,300469,2643,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-dev,https://github.com/black-forest-labs/flux
+OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,294573,31,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano,
+Qwen/Qwen3.5-4B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,293293,129,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-4B-Base,https://github.com/QwenLM
+Qwen/Qwen3.5-2B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,288890,102,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-2B-Base,https://github.com/QwenLM
+HuggingFaceTB/SmolVLM-256M-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,283313,428,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct,https://github.com/huggingface
+microsoft/Phi-3.5-vision-instruct,microsoft,VLMs (imagem → texto),mit,Permissiva,273294,739,image-text-to-text,https://huggingface.co/microsoft/Phi-3.5-vision-instruct,https://github.com/microsoft
+Snowflake/snowflake-arctic-embed-l,Snowflake,Embeddings,apache-2.0,Permissiva,269197,105,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-l,https://github.com/Snowflake-Labs
+moonshotai/Kimi-K2.5,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,266885,2571,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K2.5,https://github.com/MoonshotAI
+jinaai/jina-clip-v1,jinaai,Embeddings,apache-2.0,Permissiva,254291,259,feature-extraction,https://huggingface.co/jinaai/jina-clip-v1,https://github.com/jina-ai
+Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,253529,626,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct,https://github.com/QwenLM/Qwen3-VL
+nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,nvidia,VLMs (imagem → texto),other,Aberta com restrição,253401,180,image-text-to-text,https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,https://github.com/NVIDIA
+Qwen/Qwen3-VL-235B-A22B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,251985,424,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct,https://github.com/QwenLM/Qwen3-VL
+google/diffusiongemma-26B-A4B-it,google,VLMs (imagem → texto),apache-2.0,Permissiva,249373,1350,image-text-to-text,https://huggingface.co/google/diffusiongemma-26B-A4B-it,https://github.com/google-deepmind
+OpenGVLab/InternVL2_5-4B-MPO,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,245665,18,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2_5-4B-MPO,https://github.com/OpenGVLab
+OpenGVLab/InternVL3_5-8B,OpenGVLab,VLMs (imagem → texto),apache-2.0,Permissiva,244998,109,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL3_5-8B,https://github.com/OpenGVLab
+Qwen/Qwen-Image-Edit-2511,Qwen,Edição de imagem,apache-2.0,Permissiva,243735,1582,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit-2511,https://github.com/QwenLM/Qwen-Image
+nvidia/dragon-multiturn-query-encoder,nvidia,Embeddings,other,Aberta com restrição,231398,60,feature-extraction,https://huggingface.co/nvidia/dragon-multiturn-query-encoder,https://github.com/NVIDIA
+nvidia/dragon-multiturn-context-encoder,nvidia,Embeddings,other,Aberta com restrição,231217,25,feature-extraction,https://huggingface.co/nvidia/dragon-multiturn-context-encoder,https://github.com/NVIDIA
+microsoft/Florence-2-large,microsoft,VLMs (imagem → texto),mit,Permissiva,229303,1864,image-text-to-text,https://huggingface.co/microsoft/Florence-2-large,https://github.com/microsoft
+jinaai/jina-embeddings-v3-hf,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,229295,3,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v3-hf,https://github.com/jina-ai
+facebook/hubert-large-ll60k,facebook,Embeddings,apache-2.0,Permissiva,226946,36,feature-extraction,https://huggingface.co/facebook/hubert-large-ll60k,https://github.com/facebookresearch
+facebook/bart-base,facebook,Embeddings,apache-2.0,Permissiva,226664,207,feature-extraction,https://huggingface.co/facebook/bart-base,https://github.com/facebookresearch
+Qwen/Qwen3.5-9B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,225254,160,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-9B-Base,https://github.com/QwenLM
+mixedbread-ai/mxbai-rerank-xsmall-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,225061,59,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-xsmall-v1,https://github.com/mixedbread-ai
+microsoft/Florence-2-base-ft,microsoft,VLMs (imagem → texto),mit,Permissiva,222595,147,image-text-to-text,https://huggingface.co/microsoft/Florence-2-base-ft,https://github.com/microsoft
+nvidia/NV-Embed-v2,nvidia,Embeddings,cc-by-nc-4.0,Não comercial,215966,520,feature-extraction,https://huggingface.co/nvidia/NV-Embed-v2,https://github.com/NVIDIA
+Salesforce/blip2-opt-2.7b,Salesforce,VLMs (imagem → texto),mit,Permissiva,214983,448,image-text-to-text,https://huggingface.co/Salesforce/blip2-opt-2.7b,https://github.com/salesforce
+HuggingFaceTB/SmolVLM2-2.2B-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,197471,344,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct,https://github.com/huggingface
+HuggingFaceTB/SmolVLM-500M-Instruct,HuggingFaceTB,VLMs (imagem → texto),apache-2.0,Permissiva,196543,202,image-text-to-text,https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct,https://github.com/huggingface
+Qwen/Qwen3-VL-32B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,184974,258,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct,https://github.com/QwenLM/Qwen3-VL
+LiquidAI/LFM2.5-VL-3B,LiquidAI,VLMs (imagem → texto),other,Aberta com restrição,182188,237,image-text-to-text,https://huggingface.co/LiquidAI/LFM2.5-VL-3B,https://github.com/LiquidAI
+google/gemma-3-27b-it,google,VLMs (imagem → texto),gemma,Aberta com restrição,178061,2082,image-text-to-text,https://huggingface.co/google/gemma-3-27b-it,https://github.com/google-deepmind
+black-forest-labs/FLUX.2-small-decoder,black-forest-labs,Edição de imagem,apache-2.0,Permissiva,176424,194,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-small-decoder,https://github.com/black-forest-labs/flux
+meta-llama/Llama-Guard-4-12B,meta-llama,VLMs (imagem → texto),other,Aberta com restrição,175739,140,image-text-to-text,https://huggingface.co/meta-llama/Llama-Guard-4-12B,https://github.com/meta-llama
+intfloat/e5-large,intfloat,Embeddings,mit,Permissiva,175452,84,sentence-similarity,https://huggingface.co/intfloat/e5-large,https://github.com/intfloat
+google/paligemma-3b-ft-cococap-448,google,VLMs (imagem → texto),gemma,Aberta com restrição,166982,4,image-text-to-text,https://huggingface.co/google/paligemma-3b-ft-cococap-448,https://github.com/google-deepmind
+ibm-granite/granite-speech-4.1-2b-nar,ibm-granite,Embeddings,apache-2.0,Permissiva,158193,62,feature-extraction,https://huggingface.co/ibm-granite/granite-speech-4.1-2b-nar,https://github.com/ibm-granite
+Qwen/Qwen-Image-Edit,Qwen,Edição de imagem,apache-2.0,Permissiva,153159,2573,image-to-image,https://huggingface.co/Qwen/Qwen-Image-Edit,https://github.com/QwenLM/Qwen-Image
+facebook/hubert-base-ls960,facebook,Embeddings,apache-2.0,Permissiva,147998,77,feature-extraction,https://huggingface.co/facebook/hubert-base-ls960,https://github.com/facebookresearch
+ByteDance-Seed/UI-TARS-1.5-7B,ByteDance-Seed,VLMs (imagem → texto),apache-2.0,Permissiva,147584,626,image-text-to-text,https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B,https://github.com/ByteDance-Seed
+Qwen/Qwen3.5-122B-A10B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,147431,610,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-122B-A10B,https://github.com/QwenLM
+google/paligemma-3b-pt-224,google,VLMs (imagem → texto),gemma,Aberta com restrição,142279,783,image-text-to-text,https://huggingface.co/google/paligemma-3b-pt-224,https://github.com/google-deepmind
+Qwen/Qwen3.5-397B-A17B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,140189,1575,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-397B-A17B,https://github.com/QwenLM
+microsoft/harrier-oss-v1-0.6b,microsoft,Embeddings,mit,Permissiva,140026,345,feature-extraction,https://huggingface.co/microsoft/harrier-oss-v1-0.6b,https://github.com/microsoft
+moonshotai/Kimi-K3.1-Pro,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,139722,1923,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,https://github.com/MoonshotAI
+MiniMaxAI/MiniMax-M3.1-Flash,MiniMaxAI,VLMs (imagem → texto),other,Aberta com restrição,134643,578,image-text-to-text,https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash,
+Qwen/Qwen4-35B-A3B,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,133411,6313,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B,https://github.com/QwenLM
+Alibaba-NLP/gte-modernbert-base,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,130444,206,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-modernbert-base,https://github.com/Alibaba-NLP
+moonshotai/Kimi-K2.6,moonshotai,VLMs (imagem → texto),other,Aberta com restrição,128247,1631,image-text-to-text,https://huggingface.co/moonshotai/Kimi-K2.6,https://github.com/MoonshotAI
+black-forest-labs/FLUX.1-Kontext-dev,black-forest-labs,Edição de imagem,other,Aberta com restrição,126465,2973,image-to-image,https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev,https://github.com/black-forest-labs/flux
+black-forest-labs/flux-3-image-klein,black-forest-labs,Edição de imagem,other,Aberta com restrição,121146,1206,image-to-image,https://huggingface.co/black-forest-labs/flux-3-image-klein,https://github.com/black-forest-labs/flux
+Qwen/Qwen3-VL-8B-Thinking,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,117814,230,image-text-to-text,https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking,https://github.com/QwenLM/Qwen3-VL
+BAAI/bge-base-zh-v1.5,BAAI,Embeddings,mit,Permissiva,117004,112,feature-extraction,https://huggingface.co/BAAI/bge-base-zh-v1.5,https://github.com/FlagOpen/FlagEmbedding
+stabilityai/stable-diffusion-xl-refiner-1.0,stabilityai,Edição de imagem,openrail++,Aberta com restrição,115908,2078,image-to-image,https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0,https://github.com/stabilityai
+facebook/map-anything-apache,facebook,3D,apache-2.0,Permissiva,115263,46,image-to-3d,https://huggingface.co/facebook/map-anything-apache,https://github.com/facebookresearch
+OpenGVLab/InternVL2-2B,OpenGVLab,VLMs (imagem → texto),mit,Permissiva,110473,83,image-text-to-text,https://huggingface.co/OpenGVLab/InternVL2-2B,https://github.com/OpenGVLab
+meta-llama/Llama-4-Scout-17B-16E-Instruct,meta-llama,VLMs (imagem → texto),other,Aberta com restrição,107604,1401,image-text-to-text,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct,https://github.com/meta-llama
+google/gemma-3-4b-pt,google,VLMs (imagem → texto),gemma,Aberta com restrição,107009,179,image-text-to-text,https://huggingface.co/google/gemma-3-4b-pt,https://github.com/google-deepmind
+nomic-ai/modernbert-embed-base,nomic-ai,Embeddings,apache-2.0,Permissiva,106737,238,sentence-similarity,https://huggingface.co/nomic-ai/modernbert-embed-base,https://github.com/nomic-ai
+jinaai/jina-embeddings-v2-base-de,jinaai,Embeddings,apache-2.0,Permissiva,106269,85,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-de,https://github.com/jina-ai
+BAAI/bge-small-en,BAAI,Embeddings,mit,Permissiva,104758,95,feature-extraction,https://huggingface.co/BAAI/bge-small-en,https://github.com/FlagOpen/FlagEmbedding
+jinaai/jina-embeddings-v5-text-small-retrieval,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,104534,31,sentence-similarity,https://huggingface.co/jinaai/jina-embeddings-v5-text-small-retrieval,https://github.com/jina-ai
+microsoft/harrier-oss-v1-270m,microsoft,Embeddings,mit,Permissiva,103229,208,feature-extraction,https://huggingface.co/microsoft/harrier-oss-v1-270m,https://github.com/microsoft
+nvidia/NVIDIA-Nemotron-Parse-v1.1,nvidia,VLMs (imagem → texto),other,Aberta com restrição,101127,171,image-text-to-text,https://huggingface.co/nvidia/NVIDIA-Nemotron-Parse-v1.1,https://github.com/NVIDIA
+mixedbread-ai/mxbai-rerank-large-v2,mixedbread-ai,Rerankers,apache-2.0,Permissiva,93893,146,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v2,https://github.com/mixedbread-ai
+jinaai/jina-reranker-v3.5,jinaai,Rerankers,cc-by-nc-4.0,Não comercial,89771,59,text-ranking,https://huggingface.co/jinaai/jina-reranker-v3.5,https://github.com/jina-ai
+Snowflake/snowflake-arctic-embed-m-long,Snowflake,Embeddings,apache-2.0,Permissiva,88950,38,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-long,https://github.com/Snowflake-Labs
+allenai/olmOCR-2-7B-1025,allenai,VLMs (imagem → texto),apache-2.0,Permissiva,83795,164,image-text-to-text,https://huggingface.co/allenai/olmOCR-2-7B-1025,https://github.com/allenai
+google/medgemma-1.5-4b-it,google,VLMs (imagem → texto),other,Aberta com restrição,81098,1248,image-text-to-text,https://huggingface.co/google/medgemma-1.5-4b-it,https://github.com/google-deepmind
+Alibaba-NLP/gte-Qwen2-1.5B-instruct,Alibaba-NLP,Embeddings,apache-2.0,Permissiva,80110,240,sentence-similarity,https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct,https://github.com/Alibaba-NLP
+zai-org/GLM-4.6V-Flash,zai-org,VLMs (imagem → texto),mit,Permissiva,79234,635,image-text-to-text,https://huggingface.co/zai-org/GLM-4.6V-Flash,https://github.com/zai-org
+Snowflake/snowflake-arctic-embed-m-v1.5,Snowflake,Embeddings,apache-2.0,Permissiva,78340,73,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v1.5,https://github.com/Snowflake-Labs
+black-forest-labs/FLUX.2-klein-9B,black-forest-labs,Edição de imagem,other,Aberta com restrição,76569,1934,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-9B,https://github.com/black-forest-labs/flux
+Qwen/Qwen3.5-35B-A3B-Base,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,75731,157,image-text-to-text,https://huggingface.co/Qwen/Qwen3.5-35B-A3B-Base,https://github.com/QwenLM
+google/muril-large-cased,google,Embeddings,nao-declarada,Não declarada,74659,20,feature-extraction,https://huggingface.co/google/muril-large-cased,https://github.com/google-deepmind
+jinaai/jina-embeddings-v5-text-nano,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,71632,107,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-text-nano,https://github.com/jina-ai
+google/canine-c,google,Embeddings,apache-2.0,Permissiva,70899,38,feature-extraction,https://huggingface.co/google/canine-c,https://github.com/google-deepmind
+nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,nvidia,VLMs (imagem → texto),other,Aberta com restrição,70282,222,image-text-to-text,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,https://github.com/NVIDIA
+google/paligemma-3b-mix-224,google,VLMs (imagem → texto),gemma,Aberta com restrição,70149,112,image-text-to-text,https://huggingface.co/google/paligemma-3b-mix-224,https://github.com/google-deepmind
+jinaai/jina-embeddings-v5-text-small,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,66905,209,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v5-text-small,https://github.com/jina-ai
+jinaai/jina-clip-v2,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,66744,346,feature-extraction,https://huggingface.co/jinaai/jina-clip-v2,https://github.com/jina-ai
+Qwen/Qwen2.5-VL-32B-Instruct,Qwen,VLMs (imagem → texto),apache-2.0,Permissiva,65836,502,image-text-to-text,https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct,https://github.com/QwenLM
+allenai/Molmo2-8B,allenai,VLMs (imagem → texto),apache-2.0,Permissiva,64196,202,image-text-to-text,https://huggingface.co/allenai/Molmo2-8B,https://github.com/allenai
+OpenMOSS-Team/MOSS-Audio-Tokenizer,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,61717,48,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer,
+Qwen/Qwen3-Reranker-8B,Qwen,Rerankers,apache-2.0,Permissiva,60001,292,text-ranking,https://huggingface.co/Qwen/Qwen3-Reranker-8B,https://github.com/QwenLM/Qwen3-Embedding
+BAAI/bge-multilingual-gemma2,BAAI,Embeddings,gemma,Aberta com restrição,59426,204,feature-extraction,https://huggingface.co/BAAI/bge-multilingual-gemma2,https://github.com/FlagOpen/FlagEmbedding
+jinaai/jina-reranker-v1-turbo-en,jinaai,Rerankers,apache-2.0,Permissiva,56580,67,text-ranking,https://huggingface.co/jinaai/jina-reranker-v1-turbo-en,https://github.com/jina-ai
+facebook/bart-large,facebook,Embeddings,apache-2.0,Permissiva,51095,203,feature-extraction,https://huggingface.co/facebook/bart-large,https://github.com/facebookresearch
+Snowflake/snowflake-arctic-embed-s,Snowflake,Embeddings,apache-2.0,Permissiva,49777,29,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-s,https://github.com/Snowflake-Labs
+intfloat/e5-mistral-7b-instruct,intfloat,Embeddings,mit,Permissiva,48687,570,feature-extraction,https://huggingface.co/intfloat/e5-mistral-7b-instruct,https://github.com/intfloat
+BAAI/bge-large-en,BAAI,Embeddings,mit,Permissiva,47243,231,feature-extraction,https://huggingface.co/BAAI/bge-large-en,https://github.com/FlagOpen/FlagEmbedding
+facebook/encodec_24khz,facebook,Embeddings,nao-declarada,Não declarada,46142,56,feature-extraction,https://huggingface.co/facebook/encodec_24khz,https://github.com/facebookresearch
+black-forest-labs/FLUX.2-klein-base-9B,black-forest-labs,Edição de imagem,other,Aberta com restrição,46036,487,image-to-image,https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B,https://github.com/black-forest-labs/flux
+Snowflake/snowflake-arctic-embed-m-v2.0,Snowflake,Embeddings,apache-2.0,Permissiva,43651,112,sentence-similarity,https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0,https://github.com/Snowflake-Labs
+mixedbread-ai/mxbai-embed-xsmall-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,42553,39,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-xsmall-v1,https://github.com/mixedbread-ai
+black-forest-labs/flux-3-image-klein-base,black-forest-labs,Edição de imagem,other,Aberta com restrição,41737,300,image-to-image,https://huggingface.co/black-forest-labs/flux-3-image-klein-base,https://github.com/black-forest-labs/flux
+intfloat/e5-small,intfloat,Embeddings,mit,Permissiva,38100,47,sentence-similarity,https://huggingface.co/intfloat/e5-small,https://github.com/intfloat
+LiquidAI/LFM2.5-ColBERT-350M,LiquidAI,Embeddings,other,Aberta com restrição,33240,125,sentence-similarity,https://huggingface.co/LiquidAI/LFM2.5-ColBERT-350M,https://github.com/LiquidAI
+mixedbread-ai/mxbai-rerank-base-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,32494,48,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-base-v1,https://github.com/mixedbread-ai
+OpenMOSS-Team/MOSS-Audio-Tokenizer-v2,OpenMOSS-Team,Embeddings,apache-2.0,Permissiva,30859,26,feature-extraction,https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2,
+jinaai/jina-embeddings-v5-text-nano-retrieval,jinaai,Embeddings,cc-by-nc-4.0,Não comercial,27779,19,sentence-similarity,https://huggingface.co/jinaai/jina-embeddings-v5-text-nano-retrieval,https://github.com/jina-ai
+facebook/encodec_32khz,facebook,Embeddings,nao-declarada,Não declarada,27288,18,feature-extraction,https://huggingface.co/facebook/encodec_32khz,https://github.com/facebookresearch
+Qwen/Qwen3-VL-Reranker-8B,Qwen,Rerankers,apache-2.0,Permissiva,27082,176,text-ranking,https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B,https://github.com/QwenLM/Qwen3-VL
+facebook/map-anything,facebook,3D,cc-by-nc-4.0,Não comercial,26980,109,image-to-3d,https://huggingface.co/facebook/map-anything,https://github.com/facebookresearch
+mixedbread-ai/mxbai-embed-2d-large-v1,mixedbread-ai,Embeddings,apache-2.0,Permissiva,26679,44,feature-extraction,https://huggingface.co/mixedbread-ai/mxbai-embed-2d-large-v1,https://github.com/mixedbread-ai
+mixedbread-ai/mxbai-rerank-base-v2,mixedbread-ai,Rerankers,apache-2.0,Permissiva,25198,66,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-base-v2,https://github.com/mixedbread-ai
+microsoft/wavlm-base,microsoft,Embeddings,nao-declarada,Não declarada,23959,12,feature-extraction,https://huggingface.co/microsoft/wavlm-base,https://github.com/microsoft
+mixedbread-ai/mxbai-rerank-large-v1,mixedbread-ai,Rerankers,apache-2.0,Permissiva,20060,144,text-ranking,https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v1,https://github.com/mixedbread-ai
+nvidia/llama-nemotron-rerank-1b-v2,nvidia,Rerankers,other,Aberta com restrição,19273,68,text-ranking,https://huggingface.co/nvidia/llama-nemotron-rerank-1b-v2,https://github.com/NVIDIA
+BAAI/llm-embedder,BAAI,Embeddings,mit,Permissiva,18241,128,feature-extraction,https://huggingface.co/BAAI/llm-embedder,https://github.com/FlagOpen
+nvidia/Fixer,nvidia,Edição de imagem,other,Aberta com restrição,17568,34,image-to-image,https://huggingface.co/nvidia/Fixer,https://github.com/NVIDIA
+facebook/dpr-question_encoder-single-nq-base,facebook,Embeddings,cc-by-nc-4.0,Não comercial,14458,36,feature-extraction,https://huggingface.co/facebook/dpr-question_encoder-single-nq-base,https://github.com/facebookresearch
+jinaai/jina-embeddings-v2-base-zh,jinaai,Embeddings,apache-2.0,Permissiva,14336,247,feature-extraction,https://huggingface.co/jinaai/jina-embeddings-v2-base-zh,https://github.com/jina-ai
+nvidia/llama-embed-nemotron-8b,nvidia,Embeddings,other,Aberta com restrição,13758,171,feature-extraction,https://huggingface.co/nvidia/llama-embed-nemotron-8b,https://github.com/NVIDIA
+facebook/data2vec-audio-large,facebook,Embeddings,apache-2.0,Permissiva,13189,1,feature-extraction,https://huggingface.co/facebook/data2vec-audio-large,https://github.com/facebookresearch
+nvidia/C-RADIOv4-SO400M,nvidia,Embeddings,other,Aberta com restrição,12473,49,feature-extraction,https://huggingface.co/nvidia/C-RADIOv4-SO400M,https://github.com/NVIDIA
+microsoft/TRELLIS-text-xlarge,microsoft,3D,mit,Permissiva,12024,88,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-xlarge,https://github.com/microsoft/TRELLIS
+facebook/contriever-msmarco,facebook,Embeddings,nao-declarada,Não declarada,11735,33,feature-extraction,https://huggingface.co/facebook/contriever-msmarco,https://github.com/facebookresearch
+BAAI/bge-small-zh,BAAI,Embeddings,mit,Permissiva,11473,30,feature-extraction,https://huggingface.co/BAAI/bge-small-zh,https://github.com/FlagOpen/FlagEmbedding
+nvidia/llama-nemotron-embed-vl-1b-v2,nvidia,Embeddings,other,Aberta com restrição,10971,107,sentence-similarity,https://huggingface.co/nvidia/llama-nemotron-embed-vl-1b-v2,https://github.com/NVIDIA
+jinaai/jina-reranker-v1-tiny-en,jinaai,Rerankers,apache-2.0,Permissiva,10387,30,text-ranking,https://huggingface.co/jinaai/jina-reranker-v1-tiny-en,https://github.com/jina-ai
+microsoft/TRELLIS-text-large,microsoft,3D,mit,Permissiva,7234,19,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-large,https://github.com/microsoft/TRELLIS
+nvidia/Lyra-2.0,nvidia,3D,nao-declarada,Não declarada,4979,388,image-to-3d,https://huggingface.co/nvidia/Lyra-2.0,https://github.com/NVIDIA
+openai/shap-e,openai,3D,mit,Permissiva,4964,290,text-to-3d,https://huggingface.co/openai/shap-e,https://github.com/openai/shap-e
+facebook/VGGT-1B-Commercial,facebook,3D,other,Aberta com restrição,4612,182,image-to-3d,https://huggingface.co/facebook/VGGT-1B-Commercial,https://github.com/facebookresearch
+stabilityai/stable-point-aware-3d,stabilityai,3D,other,Aberta com restrição,4137,484,image-to-3d,https://huggingface.co/stabilityai/stable-point-aware-3d,https://github.com/stabilityai
+microsoft/TRELLIS-text-base,microsoft,3D,mit,Permissiva,3018,22,text-to-3d,https://huggingface.co/microsoft/TRELLIS-text-base,https://github.com/microsoft/TRELLIS
+nvidia/llama-nemotron-rerank-vl-1b-v2,nvidia,Rerankers,other,Aberta com restrição,2819,68,text-ranking,https://huggingface.co/nvidia/llama-nemotron-rerank-vl-1b-v2,https://github.com/NVIDIA
+facebook/map-anything-v1,facebook,3D,cc-by-nc-4.0,Não comercial,1346,26,image-to-3d,https://huggingface.co/facebook/map-anything-v1,https://github.com/facebookresearch

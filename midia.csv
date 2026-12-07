@@ -1,155 +1,153 @@
 id,organizacao,categoria,licenca,grupo_licenca,downloads,likes,tarefa,hf_url,github_url
-hexgrad/Kokoro-82M,hexgrad,Voz (TTS),apache-2.0,Permissiva,13923459,7584,text-to-speech,https://huggingface.co/hexgrad/Kokoro-82M,https://github.com/hexgrad/kokoro
-pyannote/speaker-diarization-3.1,pyannote,Transcrição (ASR),mit,Permissiva,5651150,5777,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-3.1,https://github.com/pyannote
-openai/whisper-base,openai,Transcrição (ASR),apache-2.0,Permissiva,5623190,321,automatic-speech-recognition,https://huggingface.co/openai/whisper-base,https://github.com/openai/whisper
-stabilityai/stable-diffusion-xl-base-1.0,stabilityai,Imagem,openrail++,Aberta com restrição,4715563,8528,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0,https://github.com/Stability-AI/generative-models
-pyannote/speaker-diarization-community-1,pyannote,Transcrição (ASR),cc-by-4.0,Permissiva,4688260,5381,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-community-1,https://github.com/pyannote
-coqui/XTTS-v2,coqui,Voz (TTS),other,Aberta com restrição,4563758,3999,text-to-speech,https://huggingface.co/coqui/XTTS-v2,https://github.com/coqui-ai/TTS
-openai/whisper-large-v3-turbo,openai,Transcrição (ASR),mit,Permissiva,4236159,3587,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v3-turbo,https://github.com/openai/whisper
-openai/whisper-small,openai,Transcrição (ASR),apache-2.0,Permissiva,4214370,666,automatic-speech-recognition,https://huggingface.co/openai/whisper-small,https://github.com/openai/whisper
-Lightricks/LTX-2.5,Lightricks,Vídeo,other,Aberta com restrição,3074880,14062,image-to-video,https://huggingface.co/Lightricks/LTX-2.5,https://github.com/Lightricks/LTX-Video
-ResembleAI/chatterbox,ResembleAI,Voz (TTS),mit,Permissiva,3065112,1944,text-to-speech,https://huggingface.co/ResembleAI/chatterbox,https://github.com/resemble-ai/chatterbox
-openai/whisper-large-v3,openai,Transcrição (ASR),apache-2.0,Permissiva,3000271,6874,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v3,https://github.com/openai/whisper
-facebook/musicgen-medium,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,1966198,179,text-to-audio,https://huggingface.co/facebook/musicgen-medium,https://github.com/facebookresearch/audiocraft
-Qwen/Qwen3-ASR-1.7B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,1899355,1300,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-1.7B,https://github.com/QwenLM
-facebook/wav2vec2-base-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,1554822,419,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-base-960h,https://github.com/facebookresearch
-Lightricks/LTX-Video,Lightricks,Vídeo,other,Aberta com restrição,1474002,2448,image-to-video,https://huggingface.co/Lightricks/LTX-Video,https://github.com/Lightricks/LTX-Video
-mistralai/Voxtral-Mini-4B-Realtime-2602,mistralai,Transcrição (ASR),apache-2.0,Permissiva,1420371,1068,automatic-speech-recognition,https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602,https://github.com/mistralai
-MiniMaxAI/MiniMax-H3-Image,MiniMaxAI,Imagem,other,Aberta com restrição,1143718,2703,text-to-image,https://huggingface.co/MiniMaxAI/MiniMax-H3-Image,https://github.com/MiniMax-AI
-openai/whisper-tiny,openai,Transcrição (ASR),apache-2.0,Permissiva,1013799,478,automatic-speech-recognition,https://huggingface.co/openai/whisper-tiny,https://github.com/openai/whisper
-Lightricks/LTX-2.3,Lightricks,Vídeo,other,Aberta com restrição,953132,2053,image-to-video,https://huggingface.co/Lightricks/LTX-2.3,https://github.com/Lightricks/LTX-Video
-Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,Qwen,Voz (TTS),apache-2.0,Permissiva,941115,2277,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,https://github.com/QwenLM
-Qwen/Qwen3-TTS-12Hz-0.6B-Base,Qwen,Voz (TTS),apache-2.0,Permissiva,924919,380,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base,https://github.com/QwenLM
-facebook/wav2vec2-xlsr-53-espeak-cv-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,742586,64,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-xlsr-53-espeak-cv-ft,https://github.com/facebookresearch
-Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,Qwen,Voz (TTS),apache-2.0,Permissiva,741499,495,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,https://github.com/QwenLM
-facebook/wav2vec2-large-960h-lv60-self,facebook,Transcrição (ASR),apache-2.0,Permissiva,740663,172,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self,https://github.com/facebookresearch
-microsoft/VibeVoice-ASR,microsoft,Transcrição (ASR),mit,Permissiva,711606,1341,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR,https://github.com/microsoft/VibeVoice
-pyannote/voice-activity-detection,pyannote,Transcrição (ASR),mit,Permissiva,597716,244,automatic-speech-recognition,https://huggingface.co/pyannote/voice-activity-detection,https://github.com/pyannote
-facebook/wav2vec2-lv-60-espeak-cv-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,589827,77,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft,https://github.com/facebookresearch
-Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,Qwen,Voz (TTS),apache-2.0,Permissiva,585445,216,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,https://github.com/QwenLM
-Lightricks/LTX-2,Lightricks,Vídeo,other,Aberta com restrição,556841,1818,image-to-video,https://huggingface.co/Lightricks/LTX-2,https://github.com/Lightricks/LTX-Video
-nvidia/parakeet-tdt-0.6b-v3,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,555631,1312,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3,https://github.com/NVIDIA
-microsoft/speecht5_tts,microsoft,Voz (TTS),mit,Permissiva,508279,855,text-to-speech,https://huggingface.co/microsoft/speecht5_tts,https://github.com/microsoft
-stabilityai/sdxl-turbo,stabilityai,Imagem,other,Aberta com restrição,478174,2676,text-to-image,https://huggingface.co/stabilityai/sdxl-turbo,https://github.com/stabilityai
-facebook/seamless-m4t-v2-large,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,431638,1040,automatic-speech-recognition,https://huggingface.co/facebook/seamless-m4t-v2-large,https://github.com/facebookresearch
-alibaba-pai/Wan2.2-VACE-Fun-A14B,alibaba-pai,Vídeo,apache-2.0,Permissiva,422675,132,text-to-video,https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B,https://github.com/Wan-Video/Wan2.2
-Qwen/Qwen3-ForcedAligner-0.6B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,405863,180,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B,https://github.com/QwenLM
-Qwen/Qwen-Image,Qwen,Imagem,apache-2.0,Permissiva,402655,2709,text-to-image,https://huggingface.co/Qwen/Qwen-Image,https://github.com/QwenLM/Qwen-Image
-nvidia/nemotron-3.5-asr-streaming-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,388613,1294,automatic-speech-recognition,https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b,https://github.com/NVIDIA-NeMo/NeMo
-facebook/mms-tts-hat,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,386876,6,text-to-speech,https://huggingface.co/facebook/mms-tts-hat,https://github.com/facebookresearch
-black-forest-labs/FLUX.1-dev,black-forest-labs,Imagem,other,Aberta com restrição,379581,16447,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-dev,https://github.com/black-forest-labs/flux
-Qwen/Qwen3-ASR-0.6B-hf,Qwen,Transcrição (ASR),apache-2.0,Permissiva,377623,100,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf,https://github.com/QwenLM
-Qwen/Qwen3-ASR-1.7B-hf,Qwen,Transcrição (ASR),apache-2.0,Permissiva,341492,178,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf,https://github.com/QwenLM
-stabilityai/sd-turbo,stabilityai,Imagem,nao-declarada,Não declarada,333952,475,text-to-image,https://huggingface.co/stabilityai/sd-turbo,https://github.com/stabilityai
-pyannote/speaker-diarization,pyannote,Transcrição (ASR),mit,Permissiva,320898,1374,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization,https://github.com/pyannote
-stabilityai/stable-video-diffusion-img2vid-xt,stabilityai,Vídeo,other,Aberta com restrição,305619,3506,image-to-video,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt,https://github.com/stabilityai
-black-forest-labs/FLUX.1-schnell,black-forest-labs,Imagem,apache-2.0,Permissiva,292959,7047,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-schnell,https://github.com/black-forest-labs/flux
-Qwen/Qwen-Image-2.1,Qwen,Imagem,other,Aberta com restrição,291851,3809,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2.1,https://github.com/QwenLM/Qwen-Image
-openai/whisper-small.en,openai,Transcrição (ASR),apache-2.0,Permissiva,270656,79,automatic-speech-recognition,https://huggingface.co/openai/whisper-small.en,https://github.com/openai/whisper
-facebook/mms-1b-all,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,261532,222,automatic-speech-recognition,https://huggingface.co/facebook/mms-1b-all,https://github.com/facebookresearch
-openai/whisper-medium,openai,Transcrição (ASR),apache-2.0,Permissiva,245116,322,automatic-speech-recognition,https://huggingface.co/openai/whisper-medium,https://github.com/openai/whisper
-Qwen/Qwen3-ASR-0.6B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,242349,402,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-0.6B,https://github.com/QwenLM
-OpenMOSS-Team/MOVA-360p,OpenMOSS-Team,Vídeo,apache-2.0,Permissiva,233919,218,image-to-video,https://huggingface.co/OpenMOSS-Team/MOVA-360p,https://github.com/OpenMOSS
-nvidia/canary-1b-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,231971,452,automatic-speech-recognition,https://huggingface.co/nvidia/canary-1b-v2,https://github.com/NVIDIA
-ai4bharat/indic-conformer-600m-multilingual,ai4bharat,Transcrição (ASR),mit,Permissiva,215316,303,automatic-speech-recognition,https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual,https://github.com/AI4Bharat
-ai4bharat/indic-parler-tts,ai4bharat,Voz (TTS),apache-2.0,Permissiva,199487,679,text-to-speech,https://huggingface.co/ai4bharat/indic-parler-tts,https://github.com/AI4Bharat
-pyannote/speaker-diarization-3.0,pyannote,Transcrição (ASR),mit,Permissiva,196312,237,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-3.0,https://github.com/pyannote
-facebook/musicgen-small,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,183669,534,text-to-audio,https://huggingface.co/facebook/musicgen-small,https://github.com/facebookresearch/audiocraft
-microsoft/VibeVoice-1.5B,microsoft,Voz (TTS),mit,Permissiva,176884,2531,text-to-speech,https://huggingface.co/microsoft/VibeVoice-1.5B,https://github.com/microsoft/VibeVoice
-openai/whisper-tiny.en,openai,Transcrição (ASR),apache-2.0,Permissiva,175052,134,automatic-speech-recognition,https://huggingface.co/openai/whisper-tiny.en,https://github.com/openai/whisper
-openai/whisper-base.en,openai,Transcrição (ASR),apache-2.0,Permissiva,164686,62,automatic-speech-recognition,https://huggingface.co/openai/whisper-base.en,https://github.com/openai/whisper
-stabilityai/stable-audio-3-medium,stabilityai,Áudio/Música,other,Aberta com restrição,148493,705,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-medium,https://github.com/Stability-AI/stable-audio-tools
-Wan-AI/Wan2.1-I2V-14B-480P,Wan-AI,Vídeo,apache-2.0,Permissiva,148210,246,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P,https://github.com/Wan-Video/Wan2.1
-ibm-granite/granite-4.0-1b-speech,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,143487,251,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-4.0-1b-speech,https://github.com/ibm-granite/granite-speech
-Wan-AI/Wan2.1-T2V-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,127001,1629,text-to-video,https://huggingface.co/Wan-AI/Wan2.1-T2V-14B,https://github.com/Wan-Video/Wan2.1
-OpenMOSS-Team/MOSS-TTS-Nano-100M,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,121665,256,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M,https://github.com/OpenMOSS
-Wan-AI/Wan2.1-VACE-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,121306,524,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-VACE-14B,https://github.com/Wan-Video/Wan2.1
-myshell-ai/MeloTTS-English,myshell-ai,Voz (TTS),mit,Permissiva,112894,316,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-English,https://github.com/myshell-ai/MeloTTS
-nvidia/parakeet-tdt-0.6b-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,108640,1595,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2,https://github.com/NVIDIA
-ibm-granite/granite-speech-5.0-470m-turboctc-nc,ibm-granite,Transcrição (ASR),cc-by-nc-sa-4.0,Não comercial,104138,47,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc-nc,https://github.com/ibm-granite/granite-speech
-nvidia/nemotron-speech-streaming-en-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,101117,657,automatic-speech-recognition,https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b,https://github.com/NVIDIA-NeMo/NeMo
-microsoft/VibeVoice-ASR-BitNet,microsoft,Transcrição (ASR),mit,Permissiva,100923,218,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR-BitNet,https://github.com/microsoft/VibeVoice
-openai/whisper-large-v2,openai,Transcrição (ASR),apache-2.0,Permissiva,99060,1832,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v2,https://github.com/openai/whisper
-hexgrad/Kokoro-82M-v1.1-zh,hexgrad,Voz (TTS),apache-2.0,Permissiva,90088,249,text-to-speech,https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh,https://github.com/hexgrad/kokoro
-facebook/hubert-large-ls960-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,83385,87,automatic-speech-recognition,https://huggingface.co/facebook/hubert-large-ls960-ft,https://github.com/facebookresearch
-stabilityai/stable-audio-3-small-sfx,stabilityai,Áudio/Música,other,Aberta com restrição,82966,493,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-sfx,https://github.com/Stability-AI/stable-audio-tools
-myshell-ai/MeloTTS-Korean,myshell-ai,Voz (TTS),mit,Permissiva,82158,48,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Korean,https://github.com/myshell-ai/MeloTTS
-Wan-AI/Wan2.1-T2V-1.3B,Wan-AI,Vídeo,apache-2.0,Permissiva,81142,695,text-to-video,https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B,https://github.com/Wan-Video/Wan2.1
-facebook/mms-1b-fl102,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,79894,36,automatic-speech-recognition,https://huggingface.co/facebook/mms-1b-fl102,https://github.com/facebookresearch
-microsoft/VibeVoice-Realtime-0.5B,microsoft,Voz (TTS),mit,Permissiva,77409,1328,text-to-speech,https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B,https://github.com/microsoft/VibeVoice
-nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,nvidia,Transcrição (ASR),other,Aberta com restrição,76203,2441,automatic-speech-recognition,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,https://github.com/NVIDIA
-microsoft/Phi-4-multimodal-instruct,microsoft,Transcrição (ASR),mit,Permissiva,71371,1633,automatic-speech-recognition,https://huggingface.co/microsoft/Phi-4-multimodal-instruct,https://github.com/microsoft
-OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,70559,78,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5,https://github.com/OpenMOSS
-nvidia/parakeet-tdt-1.1b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,69126,143,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-1.1b,https://github.com/NVIDIA
-stabilityai/stable-diffusion-3.5-medium,stabilityai,Imagem,other,Aberta com restrição,69052,1370,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-3.5-medium,https://github.com/Stability-AI/generative-models
-genmo/mochi-1-preview,genmo,Vídeo,apache-2.0,Permissiva,68524,1389,text-to-video,https://huggingface.co/genmo/mochi-1-preview,https://github.com/genmoai/mochi
-fishaudio/drama-3,fishaudio,Voz (TTS),other,Aberta com restrição,68263,1382,text-to-speech,https://huggingface.co/fishaudio/drama-3,https://github.com/fishaudio
-OpenMOSS-Team/MOSS-TTS-v1.5,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,66794,225,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5,https://github.com/OpenMOSS
-nvidia/diar_sortformer_4spk-v1,nvidia,Transcrição (ASR),cc-by-nc-4.0,Não comercial,65866,163,automatic-speech-recognition,https://huggingface.co/nvidia/diar_sortformer_4spk-v1,https://github.com/NVIDIA
-OpenMOSS-Team/MOSS-TTS-Local-Transformer,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,62299,32,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer,https://github.com/OpenMOSS
-stabilityai/stable-video-diffusion-img2vid,stabilityai,Vídeo,other,Aberta com restrição,61555,1094,image-to-video,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid,https://github.com/stabilityai
-facebook/wav2vec2-conformer-rope-large-960h-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,58992,17,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-conformer-rope-large-960h-ft,https://github.com/facebookresearch
-facebook/mms-tts-eng,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,55066,184,text-to-speech,https://huggingface.co/facebook/mms-tts-eng,https://github.com/facebookresearch
-Wan-AI/Wan2.2-S2V-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,51230,510,image-to-video,https://huggingface.co/Wan-AI/Wan2.2-S2V-14B,https://github.com/Wan-Video/Wan2.2
-nvidia/parakeet-ctc-1.1b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,47098,67,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-ctc-1.1b,https://github.com/NVIDIA
-ai4bharat/IndicF5,ai4bharat,Voz (TTS),mit,Permissiva,45490,560,text-to-speech,https://huggingface.co/ai4bharat/IndicF5,https://github.com/AI4Bharat
-facebook/wav2vec2-large-es-voxpopuli,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,44989,6,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-es-voxpopuli,https://github.com/facebookresearch
-Wan-AI/Wan2.1-VACE-1.3B,Wan-AI,Vídeo,apache-2.0,Permissiva,44821,163,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B,https://github.com/Wan-Video/Wan2.1
-facebook/wav2vec2-large-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,43195,40,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-960h,https://github.com/facebookresearch
-ibm-granite/granite-speech-5.0-470m-turboctc,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,42348,129,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc,https://github.com/ibm-granite/granite-speech
-stabilityai/stable-audio-3-optimized,stabilityai,Áudio/Música,other,Aberta com restrição,42213,66,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-optimized,https://github.com/Stability-AI/stable-audio-tools
-Qwen/Qwen-Image-2512,Qwen,Imagem,apache-2.0,Permissiva,35551,998,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2512,https://github.com/QwenLM/Qwen-Image
-ibm-granite/granite-speech-4.1-2b-plus,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,35543,104,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus,https://github.com/ibm-granite/granite-speech
-stabilityai/stable-diffusion-3.5-large,stabilityai,Imagem,other,Aberta com restrição,34602,4270,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-3.5-large,https://github.com/Stability-AI/generative-models
-fishaudio/s2-pro,fishaudio,Voz (TTS),other,Aberta com restrição,33902,1540,text-to-speech,https://huggingface.co/fishaudio/s2-pro,https://github.com/fishaudio
-Wan-AI/Wan2.1-I2V-14B-720P,Wan-AI,Vídeo,apache-2.0,Permissiva,30903,621,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P,https://github.com/Wan-Video/Wan2.1
-Qwen/Qwen-Image-2.1-Turbo,Qwen,Imagem,other,Aberta com restrição,29774,1171,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo,https://github.com/QwenLM/Qwen-Image
-nvidia/diar_streaming_sortformer_4spk-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,29239,152,automatic-speech-recognition,https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2,https://github.com/NVIDIA
-stabilityai/stable-audio-3-small-music,stabilityai,Áudio/Música,other,Aberta com restrição,29150,274,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-music,https://github.com/Stability-AI/stable-audio-tools
-facebook/mms-tts-pap,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,28619,1,text-to-speech,https://huggingface.co/facebook/mms-tts-pap,https://github.com/facebookresearch
-openai/whisper-medium.en,openai,Transcrição (ASR),apache-2.0,Permissiva,28404,70,automatic-speech-recognition,https://huggingface.co/openai/whisper-medium.en,https://github.com/openai/whisper
-facebook/mms-tts-nld,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,28177,5,text-to-speech,https://huggingface.co/facebook/mms-tts-nld,https://github.com/facebookresearch
-alibaba-pai/Wan2.2-Fun-5B-Control,alibaba-pai,Vídeo,apache-2.0,Permissiva,25302,22,image-to-video,https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control,https://github.com/Wan-Video/Wan2.2
-nvidia/canary-qwen-2.5b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,25085,474,automatic-speech-recognition,https://huggingface.co/nvidia/canary-qwen-2.5b,https://github.com/NVIDIA
-stabilityai/stable-audio-open-1.0,stabilityai,Áudio/Música,other,Aberta com restrição,23383,2082,text-to-audio,https://huggingface.co/stabilityai/stable-audio-open-1.0,https://github.com/Stability-AI/stable-audio-tools
-nari-labs/Dia-1.6B-0626,nari-labs,Voz (TTS),apache-2.0,Permissiva,22935,137,text-to-speech,https://huggingface.co/nari-labs/Dia-1.6B-0626,https://github.com/nari-labs/dia
-google/magenta-realtime-2,google,Áudio/Música,cc-by-4.0,Permissiva,22720,274,text-to-audio,https://huggingface.co/google/magenta-realtime-2,https://github.com/google-deepmind
-alibaba-pai/Wan2.2-Fun-5B-Control-Camera,alibaba-pai,Vídeo,apache-2.0,Permissiva,22526,5,image-to-video,https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control-Camera,https://github.com/Wan-Video/Wan2.2
-myshell-ai/MeloTTS-Chinese,myshell-ai,Voz (TTS),mit,Permissiva,21745,108,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Chinese,https://github.com/myshell-ai/MeloTTS
-stabilityai/stable-virtual-camera,stabilityai,Vídeo,other,Aberta com restrição,21259,250,image-to-video,https://huggingface.co/stabilityai/stable-virtual-camera,https://github.com/stabilityai
-nvidia/Cosmos-Predict2-2B-Video2World,nvidia,Vídeo,other,Aberta com restrição,21028,122,image-to-video,https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World,https://github.com/NVIDIA
-black-forest-labs/FLUX.1-Krea-dev,black-forest-labs,Imagem,other,Aberta com restrição,20936,976,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev,https://github.com/black-forest-labs/flux
-facebook/mms-tts-tir,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,19644,7,text-to-speech,https://huggingface.co/facebook/mms-tts-tir,https://github.com/facebookresearch
-facebook/wav2vec2-large-robust-ft-libri-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,19393,21,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-robust-ft-libri-960h,https://github.com/facebookresearch
-Wan-AI/Wan2.2-TI2V-5B,Wan-AI,Vídeo,apache-2.0,Permissiva,19364,1103,text-to-video,https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B,https://github.com/Wan-Video/Wan2.2
-stabilityai/stable-cascade,stabilityai,Imagem,other,Aberta com restrição,19152,1344,text-to-image,https://huggingface.co/stabilityai/stable-cascade,https://github.com/stabilityai
-nvidia/parakeet-ctc-0.6b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,19133,31,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-ctc-0.6b,https://github.com/NVIDIA
-nvidia/diar_streaming_sortformer_4spk-v2.1,nvidia,Transcrição (ASR),other,Aberta com restrição,19063,123,automatic-speech-recognition,https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1,https://github.com/NVIDIA
-ai4bharat/indicwav2vec-hindi,ai4bharat,Transcrição (ASR),apache-2.0,Permissiva,18571,27,automatic-speech-recognition,https://huggingface.co/ai4bharat/indicwav2vec-hindi,https://github.com/AI4Bharat
-ibm-granite/granite-speech-3.3-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,18477,57,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-3.3-2b,https://github.com/ibm-granite/granite-speech
-nvidia/parakeet-rnnt-0.6b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,18142,18,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-rnnt-0.6b,https://github.com/NVIDIA
-alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP,alibaba-pai,Vídeo,apache-2.0,Permissiva,16887,13,text-to-video,https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP,https://github.com/Wan-Video/Wan2.1
-myshell-ai/MeloTTS-Spanish,myshell-ai,Voz (TTS),mit,Permissiva,15529,30,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Spanish,https://github.com/myshell-ai/MeloTTS
-openai/whisper-large,openai,Transcrição (ASR),apache-2.0,Permissiva,15492,568,automatic-speech-recognition,https://huggingface.co/openai/whisper-large,https://github.com/openai/whisper
-nvidia/magpie_tts_multilingual_357m,nvidia,Voz (TTS),other,Aberta com restrição,15230,249,text-to-speech,https://huggingface.co/nvidia/magpie_tts_multilingual_357m,https://github.com/NVIDIA
-OpenMOSS-Team/MOSS-Image-SFT,OpenMOSS-Team,Imagem,apache-2.0,Permissiva,14649,1045,text-to-image,https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT,https://github.com/OpenMOSS
-Lightricks/LTX-Video-0.9.5,Lightricks,Vídeo,other,Aberta com restrição,14188,36,text-to-video,https://huggingface.co/Lightricks/LTX-Video-0.9.5,https://github.com/Lightricks/LTX-Video
-facebook/hubert-xlarge-ls960-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,14114,20,automatic-speech-recognition,https://huggingface.co/facebook/hubert-xlarge-ls960-ft,https://github.com/facebookresearch
-nvidia/parakeet-unified-en-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,13822,86,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-unified-en-0.6b,https://github.com/NVIDIA
-ibm-granite/granite-speech-5.0-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,13796,88,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-2b,https://github.com/ibm-granite/granite-speech
-nvidia/parakeet-tdt_ctc-110m,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,13566,59,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt_ctc-110m,https://github.com/NVIDIA
-microsoft/VibeVoice-ASR-Streaming-7B,microsoft,Transcrição (ASR),mit,Permissiva,13351,272,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B,https://github.com/microsoft/VibeVoice
-facebook/wav2vec2-large-xlsr-53-spanish,facebook,Transcrição (ASR),apache-2.0,Permissiva,12573,25,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-xlsr-53-spanish,https://github.com/facebookresearch
-stabilityai/stable-audio-3-medium-base,stabilityai,Áudio/Música,other,Aberta com restrição,12540,30,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-medium-base,https://github.com/Stability-AI/stable-audio-tools
-OpenMOSS-Team/MOSS-TTSD-v1.0,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,11473,65,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0,https://github.com/OpenMOSS
-nvidia/omni-dreams-models,nvidia,Vídeo,other,Aberta com restrição,10864,53,image-to-video,https://huggingface.co/nvidia/omni-dreams-models,https://github.com/NVIDIA
-OpenMOSS-Team/MOSS-TTS-Realtime,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,10784,122,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime,https://github.com/OpenMOSS
-myshell-ai/MeloTTS-French,myshell-ai,Voz (TTS),mit,Permissiva,10489,18,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-French,https://github.com/myshell-ai/MeloTTS
-ibm-granite/granite-speech-4.1-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,10082,169,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-4.1-2b,https://github.com/ibm-granite/granite-speech
-stabilityai/stable-audio-open-small,stabilityai,Áudio/Música,other,Aberta com restrição,9859,376,text-to-audio,https://huggingface.co/stabilityai/stable-audio-open-small,https://github.com/Stability-AI/stable-audio-tools
-OpenMOSS-Team/MOSS-SoundEffect-v2.0,OpenMOSS-Team,Áudio/Música,apache-2.0,Permissiva,9226,167,text-to-audio,https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0,https://github.com/OpenMOSS
-PixArt-alpha/PixArt-Sigma-XL-2-1024-MS,PixArt-alpha,Imagem,openrail++,Aberta com restrição,8498,112,text-to-image,https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS,https://github.com/PixArt-alpha/PixArt-alpha
-OpenMOSS-Team/MOSS-Image-Base,OpenMOSS-Team,Imagem,apache-2.0,Permissiva,8155,719,text-to-image,https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base,https://github.com/OpenMOSS
-stabilityai/stable-audio-3-small-music-base,stabilityai,Áudio/Música,other,Aberta com restrição,6856,26,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-music-base,https://github.com/Stability-AI/stable-audio-tools
-facebook/musicgen-melody,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,6588,266,text-to-audio,https://huggingface.co/facebook/musicgen-melody,https://github.com/facebookresearch/audiocraft
-MiniMaxAI/MiniMax-Music3,MiniMaxAI,Áudio/Música,nao-declarada,Não declarada,5265,1570,text-to-audio,https://huggingface.co/MiniMaxAI/MiniMax-Music3,https://github.com/MiniMax-AI
+hexgrad/Kokoro-82M,hexgrad,Voz (TTS),apache-2.0,Permissiva,13733951,7437,text-to-speech,https://huggingface.co/hexgrad/Kokoro-82M,https://github.com/hexgrad/kokoro
+pyannote/speaker-diarization-3.1,pyannote,Transcrição (ASR),mit,Permissiva,5637690,5742,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-3.1,https://github.com/pyannote
+openai/whisper-base,openai,Transcrição (ASR),apache-2.0,Permissiva,5023634,304,automatic-speech-recognition,https://huggingface.co/openai/whisper-base,https://github.com/openai/whisper
+stabilityai/stable-diffusion-xl-base-1.0,stabilityai,Imagem,openrail++,Aberta com restrição,4769080,8435,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0,https://github.com/Stability-AI/generative-models
+pyannote/speaker-diarization-community-1,pyannote,Transcrição (ASR),cc-by-4.0,Permissiva,4763981,5284,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-community-1,https://github.com/pyannote
+coqui/XTTS-v2,coqui,Voz (TTS),other,Aberta com restrição,4425681,3913,text-to-speech,https://huggingface.co/coqui/XTTS-v2,https://github.com/coqui-ai/TTS
+openai/whisper-large-v3-turbo,openai,Transcrição (ASR),mit,Permissiva,4346741,3515,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v3-turbo,https://github.com/openai/whisper
+openai/whisper-small,openai,Transcrição (ASR),apache-2.0,Permissiva,4334559,641,automatic-speech-recognition,https://huggingface.co/openai/whisper-small,https://github.com/openai/whisper
+ResembleAI/chatterbox,ResembleAI,Voz (TTS),mit,Permissiva,3548881,1940,text-to-speech,https://huggingface.co/ResembleAI/chatterbox,https://github.com/resemble-ai/chatterbox
+Lightricks/LTX-2.5,Lightricks,Vídeo,other,Aberta com restrição,3164041,14590,image-to-video,https://huggingface.co/Lightricks/LTX-2.5,https://github.com/Lightricks/LTX-Video
+openai/whisper-large-v3,openai,Transcrição (ASR),apache-2.0,Permissiva,2910238,6527,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v3,https://github.com/openai/whisper
+facebook/musicgen-medium,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,1997111,175,text-to-audio,https://huggingface.co/facebook/musicgen-medium,https://github.com/facebookresearch/audiocraft
+Qwen/Qwen3-ASR-1.7B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,1961195,1255,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-1.7B,https://github.com/QwenLM
+Lightricks/LTX-Video,Lightricks,Vídeo,other,Aberta com restrição,1719262,2436,image-to-video,https://huggingface.co/Lightricks/LTX-Video,https://github.com/Lightricks/LTX-Video
+MiniMaxAI/MiniMax-H3-Image,MiniMaxAI,Imagem,other,Aberta com restrição,1406142,1602,text-to-image,https://huggingface.co/MiniMaxAI/MiniMax-H3-Image,https://github.com/MiniMax-AI
+facebook/wav2vec2-base-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,1367439,410,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-base-960h,https://github.com/facebookresearch
+mistralai/Voxtral-Mini-4B-Realtime-2602,mistralai,Transcrição (ASR),apache-2.0,Permissiva,1317148,1044,automatic-speech-recognition,https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602,https://github.com/mistralai
+openai/whisper-tiny,openai,Transcrição (ASR),apache-2.0,Permissiva,1113700,461,automatic-speech-recognition,https://huggingface.co/openai/whisper-tiny,https://github.com/openai/whisper
+Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,Qwen,Voz (TTS),apache-2.0,Permissiva,1082136,2291,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,https://github.com/QwenLM
+Lightricks/LTX-2.3,Lightricks,Vídeo,other,Aberta com restrição,1043879,2044,image-to-video,https://huggingface.co/Lightricks/LTX-2.3,https://github.com/Lightricks/LTX-Video
+Qwen/Qwen3-TTS-12Hz-0.6B-Base,Qwen,Voz (TTS),apache-2.0,Permissiva,930183,377,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base,https://github.com/QwenLM
+Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,Qwen,Voz (TTS),apache-2.0,Permissiva,780743,494,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,https://github.com/QwenLM
+facebook/wav2vec2-xlsr-53-espeak-cv-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,751947,54,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-xlsr-53-espeak-cv-ft,https://github.com/facebookresearch
+microsoft/VibeVoice-ASR,microsoft,Transcrição (ASR),mit,Permissiva,690846,1330,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR,https://github.com/microsoft/VibeVoice
+facebook/wav2vec2-lv-60-espeak-cv-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,667457,74,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft,https://github.com/facebookresearch
+pyannote/voice-activity-detection,pyannote,Transcrição (ASR),mit,Permissiva,661070,245,automatic-speech-recognition,https://huggingface.co/pyannote/voice-activity-detection,https://github.com/pyannote
+facebook/wav2vec2-large-960h-lv60-self,facebook,Transcrição (ASR),apache-2.0,Permissiva,609432,167,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self,https://github.com/facebookresearch
+Lightricks/LTX-2,Lightricks,Vídeo,other,Aberta com restrição,579592,1778,image-to-video,https://huggingface.co/Lightricks/LTX-2,https://github.com/Lightricks/LTX-Video
+nvidia/parakeet-tdt-0.6b-v3,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,549685,1318,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3,https://github.com/NVIDIA
+facebook/mms-tts-hat,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,524661,4,text-to-speech,https://huggingface.co/facebook/mms-tts-hat,https://github.com/facebookresearch
+stabilityai/sdxl-turbo,stabilityai,Imagem,other,Aberta com restrição,488947,2654,text-to-image,https://huggingface.co/stabilityai/sdxl-turbo,https://github.com/stabilityai
+microsoft/speecht5_tts,microsoft,Voz (TTS),mit,Permissiva,467137,849,text-to-speech,https://huggingface.co/microsoft/speecht5_tts,https://github.com/microsoft
+pyannote/speaker-diarization,pyannote,Transcrição (ASR),mit,Permissiva,440031,1382,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization,https://github.com/pyannote
+facebook/seamless-m4t-v2-large,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,431266,1033,automatic-speech-recognition,https://huggingface.co/facebook/seamless-m4t-v2-large,https://github.com/facebookresearch
+alibaba-pai/Wan2.2-VACE-Fun-A14B,alibaba-pai,Vídeo,apache-2.0,Permissiva,424643,132,text-to-video,https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B,https://github.com/Wan-Video/Wan2.2
+Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,Qwen,Voz (TTS),apache-2.0,Permissiva,424347,211,text-to-speech,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,https://github.com/QwenLM
+Qwen/Qwen3-ForcedAligner-0.6B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,408502,177,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B,https://github.com/QwenLM
+Qwen/Qwen-Image,Qwen,Imagem,apache-2.0,Permissiva,400489,2687,text-to-image,https://huggingface.co/Qwen/Qwen-Image,https://github.com/QwenLM/Qwen-Image
+nvidia/nemotron-3.5-asr-streaming-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,389913,1289,automatic-speech-recognition,https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b,https://github.com/NVIDIA-NeMo/NeMo
+stabilityai/sd-turbo,stabilityai,Imagem,nao-declarada,Não declarada,343001,475,text-to-image,https://huggingface.co/stabilityai/sd-turbo,https://github.com/stabilityai
+Qwen/Qwen3-ASR-1.7B-hf,Qwen,Transcrição (ASR),apache-2.0,Permissiva,339120,172,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf,https://github.com/QwenLM
+black-forest-labs/FLUX.1-dev,black-forest-labs,Imagem,other,Aberta com restrição,314993,16156,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-dev,https://github.com/black-forest-labs/flux
+facebook/mms-1b-all,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,302537,216,automatic-speech-recognition,https://huggingface.co/facebook/mms-1b-all,https://github.com/facebookresearch
+Qwen/Qwen-Image-2.1,Qwen,Imagem,other,Aberta com restrição,299903,3743,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2.1,https://github.com/QwenLM/Qwen-Image
+stabilityai/stable-video-diffusion-img2vid-xt,stabilityai,Vídeo,other,Aberta com restrição,299245,3411,image-to-video,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt,https://github.com/stabilityai
+black-forest-labs/FLUX.1-schnell,black-forest-labs,Imagem,apache-2.0,Permissiva,294954,7009,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-schnell,https://github.com/black-forest-labs/flux
+openai/whisper-small.en,openai,Transcrição (ASR),apache-2.0,Permissiva,286616,61,automatic-speech-recognition,https://huggingface.co/openai/whisper-small.en,https://github.com/openai/whisper
+Qwen/Qwen3-ASR-0.6B-hf,Qwen,Transcrição (ASR),apache-2.0,Permissiva,276357,92,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf,https://github.com/QwenLM
+Qwen/Qwen3-ASR-0.6B,Qwen,Transcrição (ASR),apache-2.0,Permissiva,255349,399,automatic-speech-recognition,https://huggingface.co/Qwen/Qwen3-ASR-0.6B,https://github.com/QwenLM
+nvidia/canary-1b-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,240943,445,automatic-speech-recognition,https://huggingface.co/nvidia/canary-1b-v2,https://github.com/NVIDIA
+openai/whisper-medium,openai,Transcrição (ASR),apache-2.0,Permissiva,239976,310,automatic-speech-recognition,https://huggingface.co/openai/whisper-medium,https://github.com/openai/whisper
+OpenMOSS-Team/MOVA-360p,OpenMOSS-Team,Vídeo,apache-2.0,Permissiva,237093,218,image-to-video,https://huggingface.co/OpenMOSS-Team/MOVA-360p,https://github.com/OpenMOSS
+ai4bharat/indic-conformer-600m-multilingual,ai4bharat,Transcrição (ASR),mit,Permissiva,203466,316,automatic-speech-recognition,https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual,https://github.com/AI4Bharat
+ai4bharat/indic-parler-tts,ai4bharat,Voz (TTS),apache-2.0,Permissiva,200743,735,text-to-speech,https://huggingface.co/ai4bharat/indic-parler-tts,https://github.com/AI4Bharat
+openai/whisper-tiny.en,openai,Transcrição (ASR),apache-2.0,Permissiva,195916,125,automatic-speech-recognition,https://huggingface.co/openai/whisper-tiny.en,https://github.com/openai/whisper
+pyannote/speaker-diarization-3.0,pyannote,Transcrição (ASR),mit,Permissiva,191754,238,automatic-speech-recognition,https://huggingface.co/pyannote/speaker-diarization-3.0,https://github.com/pyannote
+Wan-AI/Wan2.1-I2V-14B-480P,Wan-AI,Vídeo,apache-2.0,Permissiva,177607,247,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P,https://github.com/Wan-Video/Wan2.1
+facebook/musicgen-small,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,177538,529,text-to-audio,https://huggingface.co/facebook/musicgen-small,https://github.com/facebookresearch/audiocraft
+openai/whisper-base.en,openai,Transcrição (ASR),apache-2.0,Permissiva,170713,46,automatic-speech-recognition,https://huggingface.co/openai/whisper-base.en,https://github.com/openai/whisper
+Wan-AI/Wan2.1-T2V-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,140968,1604,text-to-video,https://huggingface.co/Wan-AI/Wan2.1-T2V-14B,https://github.com/Wan-Video/Wan2.1
+stabilityai/stable-audio-3-medium,stabilityai,Áudio/Música,other,Aberta com restrição,131252,725,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-medium,https://github.com/Stability-AI/stable-audio-tools
+stabilityai/stable-diffusion-3.5-medium,stabilityai,Imagem,other,Aberta com restrição,131205,1369,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-3.5-medium,https://github.com/Stability-AI/generative-models
+nvidia/parakeet-tdt-0.6b-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,127022,1590,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2,https://github.com/NVIDIA
+myshell-ai/MeloTTS-English,myshell-ai,Voz (TTS),mit,Permissiva,125130,314,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-English,https://github.com/myshell-ai/MeloTTS
+Wan-AI/Wan2.1-VACE-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,119401,523,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-VACE-14B,https://github.com/Wan-Video/Wan2.1
+ibm-granite/granite-4.0-1b-speech,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,106969,251,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-4.0-1b-speech,https://github.com/ibm-granite/granite-speech
+ibm-granite/granite-speech-5.0-470m-turboctc-nc,ibm-granite,Transcrição (ASR),cc-by-nc-sa-4.0,Não comercial,104334,47,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc-nc,https://github.com/ibm-granite/granite-speech
+fishaudio/drama-3,fishaudio,Voz (TTS),other,Aberta com restrição,103177,1350,text-to-speech,https://huggingface.co/fishaudio/drama-3,https://github.com/fishaudio
+OpenMOSS-Team/MOSS-TTS-Nano-100M,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,101956,255,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M,https://github.com/OpenMOSS
+Wan-AI/Wan2.1-T2V-1.3B,Wan-AI,Vídeo,apache-2.0,Permissiva,99270,702,text-to-video,https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B,https://github.com/Wan-Video/Wan2.1
+microsoft/VibeVoice-1.5B,microsoft,Voz (TTS),mit,Permissiva,96659,2514,text-to-speech,https://huggingface.co/microsoft/VibeVoice-1.5B,https://github.com/microsoft/VibeVoice
+openai/whisper-large-v2,openai,Transcrição (ASR),apache-2.0,Permissiva,94301,1817,automatic-speech-recognition,https://huggingface.co/openai/whisper-large-v2,https://github.com/openai/whisper
+nvidia/nemotron-speech-streaming-en-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,91378,639,automatic-speech-recognition,https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b,https://github.com/NVIDIA-NeMo/NeMo
+microsoft/VibeVoice-ASR-BitNet,microsoft,Transcrição (ASR),mit,Permissiva,90582,214,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR-BitNet,https://github.com/microsoft/VibeVoice
+facebook/mms-1b-fl102,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,90581,32,automatic-speech-recognition,https://huggingface.co/facebook/mms-1b-fl102,https://github.com/facebookresearch
+hexgrad/Kokoro-82M-v1.1-zh,hexgrad,Voz (TTS),apache-2.0,Permissiva,90045,249,text-to-speech,https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh,https://github.com/hexgrad/kokoro
+myshell-ai/MeloTTS-Korean,myshell-ai,Voz (TTS),mit,Permissiva,89709,48,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Korean,https://github.com/myshell-ai/MeloTTS
+stabilityai/stable-audio-3-small-sfx,stabilityai,Áudio/Música,other,Aberta com restrição,81772,552,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-sfx,https://github.com/Stability-AI/stable-audio-tools
+microsoft/VibeVoice-Realtime-0.5B,microsoft,Voz (TTS),mit,Permissiva,80771,1318,text-to-speech,https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B,https://github.com/microsoft/VibeVoice
+nvidia/parakeet-tdt-1.1b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,76007,140,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt-1.1b,https://github.com/NVIDIA
+microsoft/Phi-4-multimodal-instruct,microsoft,Transcrição (ASR),mit,Permissiva,75708,1618,automatic-speech-recognition,https://huggingface.co/microsoft/Phi-4-multimodal-instruct,https://github.com/microsoft
+OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,74308,81,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5,https://github.com/OpenMOSS
+facebook/hubert-large-ls960-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,70729,81,automatic-speech-recognition,https://huggingface.co/facebook/hubert-large-ls960-ft,https://github.com/facebookresearch
+OpenMOSS-Team/MOSS-TTS-v1.5,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,66576,221,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5,https://github.com/OpenMOSS
+nvidia/diar_sortformer_4spk-v1,nvidia,Transcrição (ASR),cc-by-nc-4.0,Não comercial,66217,160,automatic-speech-recognition,https://huggingface.co/nvidia/diar_sortformer_4spk-v1,https://github.com/NVIDIA
+OpenMOSS-Team/MOSS-TTS-Local-Transformer,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,63824,32,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer,https://github.com/OpenMOSS
+Wan-AI/Wan2.2-S2V-14B,Wan-AI,Vídeo,apache-2.0,Permissiva,62898,511,image-to-video,https://huggingface.co/Wan-AI/Wan2.2-S2V-14B,https://github.com/Wan-Video/Wan2.2
+Wan-AI/Wan2.1-VACE-1.3B,Wan-AI,Vídeo,apache-2.0,Permissiva,61153,164,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B,https://github.com/Wan-Video/Wan2.1
+stabilityai/stable-video-diffusion-img2vid,stabilityai,Vídeo,other,Aberta com restrição,61085,1070,image-to-video,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid,https://github.com/stabilityai
+facebook/mms-tts-eng,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,53095,180,text-to-speech,https://huggingface.co/facebook/mms-tts-eng,https://github.com/facebookresearch
+facebook/wav2vec2-conformer-rope-large-960h-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,53059,11,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-conformer-rope-large-960h-ft,https://github.com/facebookresearch
+ai4bharat/IndicF5,ai4bharat,Voz (TTS),mit,Permissiva,53002,613,text-to-speech,https://huggingface.co/ai4bharat/IndicF5,https://github.com/AI4Bharat
+stabilityai/stable-audio-3-optimized,stabilityai,Áudio/Música,other,Aberta com restrição,52276,67,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-optimized,https://github.com/Stability-AI/stable-audio-tools
+nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,nvidia,Transcrição (ASR),other,Aberta com restrição,50541,1024,automatic-speech-recognition,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,https://github.com/NVIDIA
+facebook/wav2vec2-large-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,48017,35,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-960h,https://github.com/facebookresearch
+nvidia/parakeet-ctc-1.1b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,44242,62,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-ctc-1.1b,https://github.com/NVIDIA
+facebook/wav2vec2-large-es-voxpopuli,facebook,Transcrição (ASR),cc-by-nc-4.0,Não comercial,43531,1,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-es-voxpopuli,https://github.com/facebookresearch
+stabilityai/stable-diffusion-3.5-large,stabilityai,Imagem,other,Aberta com restrição,43237,3924,text-to-image,https://huggingface.co/stabilityai/stable-diffusion-3.5-large,https://github.com/Stability-AI/generative-models
+ibm-granite/granite-speech-5.0-470m-turboctc,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,39906,129,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc,https://github.com/ibm-granite/granite-speech
+Wan-AI/Wan2.1-I2V-14B-720P,Wan-AI,Vídeo,apache-2.0,Permissiva,36599,620,image-to-video,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P,https://github.com/Wan-Video/Wan2.1
+ibm-granite/granite-speech-4.1-2b-plus,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,35854,104,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-4.1-2b-plus,https://github.com/ibm-granite/granite-speech
+Qwen/Qwen-Image-2512,Qwen,Imagem,apache-2.0,Permissiva,34272,968,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2512,https://github.com/QwenLM/Qwen-Image
+fishaudio/s2-pro,fishaudio,Voz (TTS),other,Aberta com restrição,33578,1542,text-to-speech,https://huggingface.co/fishaudio/s2-pro,https://github.com/fishaudio
+openai/whisper-medium.en,openai,Transcrição (ASR),apache-2.0,Permissiva,32927,61,automatic-speech-recognition,https://huggingface.co/openai/whisper-medium.en,https://github.com/openai/whisper
+alibaba-pai/Wan2.2-Fun-5B-Control,alibaba-pai,Vídeo,apache-2.0,Permissiva,31862,23,image-to-video,https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control,https://github.com/Wan-Video/Wan2.2
+Qwen/Qwen-Image-2.1-Turbo,Qwen,Imagem,other,Aberta com restrição,30878,1110,text-to-image,https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo,https://github.com/QwenLM/Qwen-Image
+stabilityai/stable-audio-3-small-music,stabilityai,Áudio/Música,other,Aberta com restrição,30127,286,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-music,https://github.com/Stability-AI/stable-audio-tools
+nvidia/diar_streaming_sortformer_4spk-v2,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,29280,147,automatic-speech-recognition,https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2,https://github.com/NVIDIA
+facebook/mms-tts-pap,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,28806,0,text-to-speech,https://huggingface.co/facebook/mms-tts-pap,https://github.com/facebookresearch
+nvidia/canary-qwen-2.5b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,28755,470,automatic-speech-recognition,https://huggingface.co/nvidia/canary-qwen-2.5b,https://github.com/NVIDIA
+facebook/mms-tts-nld,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,28155,5,text-to-speech,https://huggingface.co/facebook/mms-tts-nld,https://github.com/facebookresearch
+stabilityai/stable-audio-open-1.0,stabilityai,Áudio/Música,other,Aberta com restrição,27395,2123,text-to-audio,https://huggingface.co/stabilityai/stable-audio-open-1.0,https://github.com/Stability-AI/stable-audio-tools
+nari-labs/Dia-1.6B-0626,nari-labs,Voz (TTS),apache-2.0,Permissiva,27169,135,text-to-speech,https://huggingface.co/nari-labs/Dia-1.6B-0626,https://github.com/nari-labs/dia
+google/magenta-realtime-2,google,Áudio/Música,cc-by-4.0,Permissiva,25934,270,text-to-audio,https://huggingface.co/google/magenta-realtime-2,https://github.com/google-deepmind
+nvidia/Cosmos-Predict2-2B-Video2World,nvidia,Vídeo,other,Aberta com restrição,25308,127,image-to-video,https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World,https://github.com/NVIDIA
+nvidia/parakeet-ctc-0.6b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,23147,28,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-ctc-0.6b,https://github.com/NVIDIA
+myshell-ai/MeloTTS-Chinese,myshell-ai,Voz (TTS),mit,Permissiva,22934,109,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Chinese,https://github.com/myshell-ai/MeloTTS
+nvidia/parakeet-unified-en-0.6b,nvidia,Transcrição (ASR),other,Aberta com restrição,20315,82,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-unified-en-0.6b,https://github.com/NVIDIA
+Wan-AI/Wan2.2-TI2V-5B,Wan-AI,Vídeo,apache-2.0,Permissiva,20271,1130,text-to-video,https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B,https://github.com/Wan-Video/Wan2.2
+ibm-granite/granite-speech-3.3-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,20239,57,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-3.3-2b,https://github.com/ibm-granite/granite-speech
+facebook/wav2vec2-large-robust-ft-libri-960h,facebook,Transcrição (ASR),apache-2.0,Permissiva,19965,17,automatic-speech-recognition,https://huggingface.co/facebook/wav2vec2-large-robust-ft-libri-960h,https://github.com/facebookresearch
+black-forest-labs/FLUX.1-Krea-dev,black-forest-labs,Imagem,other,Aberta com restrição,19871,976,text-to-image,https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev,https://github.com/black-forest-labs/flux
+alibaba-pai/Wan2.2-Fun-5B-Control-Camera,alibaba-pai,Vídeo,apache-2.0,Permissiva,19760,6,image-to-video,https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control-Camera,https://github.com/Wan-Video/Wan2.2
+ibm-granite/granite-speech-5.0-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,19024,89,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-5.0-2b,https://github.com/ibm-granite/granite-speech
+ai4bharat/indicwav2vec-hindi,ai4bharat,Transcrição (ASR),apache-2.0,Permissiva,18082,28,automatic-speech-recognition,https://huggingface.co/ai4bharat/indicwav2vec-hindi,https://github.com/AI4Bharat
+alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP,alibaba-pai,Vídeo,apache-2.0,Permissiva,18012,13,text-to-video,https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP,https://github.com/Wan-Video/Wan2.1
+nvidia/diar_streaming_sortformer_4spk-v2.1,nvidia,Transcrição (ASR),other,Aberta com restrição,17676,121,automatic-speech-recognition,https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1,https://github.com/NVIDIA
+nvidia/parakeet-rnnt-0.6b,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,17431,15,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-rnnt-0.6b,https://github.com/NVIDIA
+myshell-ai/MeloTTS-French,myshell-ai,Voz (TTS),mit,Permissiva,17290,18,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-French,https://github.com/myshell-ai/MeloTTS
+facebook/mms-tts-tir,facebook,Voz (TTS),cc-by-nc-4.0,Não comercial,17044,3,text-to-speech,https://huggingface.co/facebook/mms-tts-tir,https://github.com/facebookresearch
+nvidia/magpie_tts_multilingual_357m,nvidia,Voz (TTS),other,Aberta com restrição,16329,249,text-to-speech,https://huggingface.co/nvidia/magpie_tts_multilingual_357m,https://github.com/NVIDIA
+myshell-ai/MeloTTS-Spanish,myshell-ai,Voz (TTS),mit,Permissiva,16290,30,text-to-speech,https://huggingface.co/myshell-ai/MeloTTS-Spanish,https://github.com/myshell-ai/MeloTTS
+Lightricks/LTX-Video-0.9.5,Lightricks,Vídeo,other,Aberta com restrição,16181,41,text-to-video,https://huggingface.co/Lightricks/LTX-Video-0.9.5,https://github.com/Lightricks/LTX-Video
+stabilityai/stable-cascade,stabilityai,Imagem,other,Aberta com restrição,15854,1328,text-to-image,https://huggingface.co/stabilityai/stable-cascade,https://github.com/stabilityai
+nvidia/parakeet-tdt_ctc-110m,nvidia,Transcrição (ASR),cc-by-4.0,Permissiva,15239,57,automatic-speech-recognition,https://huggingface.co/nvidia/parakeet-tdt_ctc-110m,https://github.com/NVIDIA
+microsoft/VibeVoice-ASR-Streaming-7B,microsoft,Transcrição (ASR),mit,Permissiva,14395,234,automatic-speech-recognition,https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B,https://github.com/microsoft/VibeVoice
+stabilityai/stable-virtual-camera,stabilityai,Vídeo,other,Aberta com restrição,14212,251,image-to-video,https://huggingface.co/stabilityai/stable-virtual-camera,https://github.com/stabilityai
+facebook/hubert-xlarge-ls960-ft,facebook,Transcrição (ASR),apache-2.0,Permissiva,14086,16,automatic-speech-recognition,https://huggingface.co/facebook/hubert-xlarge-ls960-ft,https://github.com/facebookresearch
+OpenMOSS-Team/MOSS-Image-SFT,OpenMOSS-Team,Imagem,apache-2.0,Permissiva,13129,1000,text-to-image,https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT,https://github.com/OpenMOSS
+ibm-granite/granite-speech-4.1-2b,ibm-granite,Transcrição (ASR),apache-2.0,Permissiva,12304,169,automatic-speech-recognition,https://huggingface.co/ibm-granite/granite-speech-4.1-2b,https://github.com/ibm-granite/granite-speech
+stabilityai/stable-audio-3-medium-base,stabilityai,Áudio/Música,other,Aberta com restrição,12249,30,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-medium-base,https://github.com/Stability-AI/stable-audio-tools
+stabilityai/stable-audio-open-small,stabilityai,Áudio/Música,other,Aberta com restrição,12195,386,text-to-audio,https://huggingface.co/stabilityai/stable-audio-open-small,https://github.com/Stability-AI/stable-audio-tools
+openai/whisper-large,openai,Transcrição (ASR),apache-2.0,Permissiva,11955,555,automatic-speech-recognition,https://huggingface.co/openai/whisper-large,https://github.com/openai/whisper
+alibaba-pai/Wan2.2-Fun-A14B-Control,alibaba-pai,Vídeo,apache-2.0,Permissiva,11492,82,image-to-video,https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control,https://github.com/Wan-Video/Wan2.2
+OpenMOSS-Team/MOSS-TTSD-v1.0,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,11162,66,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0,https://github.com/OpenMOSS
+OpenMOSS-Team/MOSS-TTS-Realtime,OpenMOSS-Team,Voz (TTS),apache-2.0,Permissiva,10856,123,text-to-speech,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime,https://github.com/OpenMOSS
+OpenMOSS-Team/MOSS-SoundEffect-v2.0,OpenMOSS-Team,Áudio/Música,apache-2.0,Permissiva,10206,164,text-to-audio,https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0,https://github.com/OpenMOSS
+OpenMOSS-Team/MOSS-Image-Base,OpenMOSS-Team,Imagem,apache-2.0,Permissiva,7931,695,text-to-image,https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base,https://github.com/OpenMOSS
+stabilityai/stable-audio-3-small-music-base,stabilityai,Áudio/Música,other,Aberta com restrição,6764,26,text-to-audio,https://huggingface.co/stabilityai/stable-audio-3-small-music-base,https://github.com/Stability-AI/stable-audio-tools
+facebook/musicgen-melody,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,6561,262,text-to-audio,https://huggingface.co/facebook/musicgen-melody,https://github.com/facebookresearch/audiocraft
+MiniMaxAI/MiniMax-Music3,MiniMaxAI,Áudio/Música,nao-declarada,Não declarada,5360,1548,text-to-audio,https://huggingface.co/MiniMaxAI/MiniMax-Music3,https://github.com/MiniMax-AI
+facebook/musicgen-stereo-medium,facebook,Áudio/Música,cc-by-nc-4.0,Não comercial,5233,36,text-to-audio,https://huggingface.co/facebook/musicgen-stereo-medium,https://github.com/facebookresearch/audiocraft
