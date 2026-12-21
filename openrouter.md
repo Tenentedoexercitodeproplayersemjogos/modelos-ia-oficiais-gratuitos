@@ -1,12 +1,13 @@
 # Grátis para usar (OpenRouter)
 
-**13 modelos** com custo zero na OpenRouter.
+**14 modelos** com custo zero na OpenRouter.
 
 ⚠️ **Grátis para usar não é licença livre.** Aqui o custo é zero, mas os termos de uso são da plataforma e podem mudar. A coluna Licença mostra o que o card do Hugging Face declara (quando existe).
 
 | Modelo | Contexto | Modalidade | Licença (HF) | OpenRouter |
 |---|---:|---|---|---|
-| Meta: Muse Ember 1.1 (free) | 1.048.576 | text+image+file+audio+video->text | nao-informada | [usar](https://openrouter.ai/meta/muse-ember-1.1:free) |
+| Prime Intellect: INTELLECT-4 (free) | 1.048.576 | text->text | mit | [usar](https://openrouter.ai/prime-intellect/intellect-4:free) |
+| ScaleDown: Toolcall Fast (free) | 100.000 | text->text | nao-informada | [usar](https://openrouter.ai/scaledown/toolcall-fast:free) |
 | Recursive: Flint Latest (free) | 262.144 | text->text | nao-informada | [usar](https://openrouter.ai/~recursive/flint-latest:free) |
 | Recursive: Flint 1.1 (free) | 262.144 | text->text | apache-2.0 | [usar](https://openrouter.ai/recursive/flint-v1.1:free) |
 | ScaleDown: Toolcall (free) | 1.000.000 | text->text | nao-informada | [usar](https://openrouter.ai/scaledown/toolcall:free) |
