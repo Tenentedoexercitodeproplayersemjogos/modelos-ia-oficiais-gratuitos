@@ -7,11 +7,11 @@
 | Modelo | Contexto | Modalidade | Licença (HF) | OpenRouter |
 |---|---:|---|---|---|
 | Prime Intellect: INTELLECT-4 (free) | 1.048.576 | text->text | mit | [usar](https://openrouter.ai/prime-intellect/intellect-4:free) |
-| ScaleDown: Toolcall Fast (free) | 100.000 | text->text | nao-informada | [usar](https://openrouter.ai/scaledown/toolcall-fast:free) |
 | Recursive: Flint Latest (free) | 262.144 | text->text | nao-informada | [usar](https://openrouter.ai/~recursive/flint-latest:free) |
 | Recursive: Flint 1.1 (free) | 262.144 | text->text | apache-2.0 | [usar](https://openrouter.ai/recursive/flint-v1.1:free) |
 | ScaleDown: Toolcall (free) | 1.000.000 | text->text | nao-informada | [usar](https://openrouter.ai/scaledown/toolcall:free) |
 | LiquidAI: LFM3-1.7B (free) | 262.144 | text->text | other | [usar](https://openrouter.ai/liquid/lfm-3-1.7b:free) |
+| Particle AI: Particle-1 (free) | 1.048.576 | text+image->text | nao-informada | [usar](https://openrouter.ai/particle-ai/particle-1:free) |
 | NVIDIA: Nemotron 3.5 Super VL (free) | 1.000.000 | text+image+video->text | other | [usar](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
 | Z.ai: GLM Latest (free) | 1.048.576 | text->text | nao-informada | [usar](https://openrouter.ai/~z-ai/glm-latest:free) |
 | Z.ai: GLM 5.3 (free) | 1.048.576 | text->text | other | [usar](https://openrouter.ai/z-ai/glm-5.3:free) |
